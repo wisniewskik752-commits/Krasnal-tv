@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090d18"><title>KRASNAL TV</title>
+<meta name="theme-color" content="#090d18"><link rel="manifest" href="./manifest.webmanifest"><title>KRASNAL TV</title>
 <style>
 :root{color-scheme:dark;--bg:#090d18;--panel:#111a2b;--panel2:#172238;--line:#26344d;--txt:#edf3ff;--muted:#91a2bd;--accent:#65e0b5}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#182b42 0,transparent 42%),var(--bg);color:var(--txt);font:15px system-ui,Arial,sans-serif}
@@ -21,12 +21,12 @@ footer{max-width:1200px;margin:0 auto;padding:0 16px 30px;color:var(--muted);fon
 </style>
 </head>
 <body>
-<header><div><div class="brand">KRASNAL <span>TV</span></div><div class="sub">Twoja telewizja. Jedna lista. Prosty odtwarzacz.</div></div><div class="sub" id="status">Łączenie z katalogiem…</div></header>
+<header><div><div class="brand">KRASNAL <span>TV</span></div><div class="sub">Twoja telewizja. Jedna lista. Prosty odtwarzacz.</div></div><div style="display:flex;align-items:center;gap:10px"><button id="install" hidden>＋ Zainstaluj</button><div class="sub" id="status">Łączenie z katalogiem…</div></div></header>
 <main>
 <section class="panel">
  <div class="player"><video id="video" controls playsinline></video><div class="placeholder" id="placeholder">Wybierz kanał z listy po prawej.<br><small>Odtwarzanie zależy od dostępności i zgodności transmisji.</small></div></div>
  <div class="now"><div><div class="sub">TERAZ OGLĄDASZ</div><strong id="current">Nie wybrano kanału</strong></div><span class="tag" id="live">GOTOWY</span></div>
- <div class="tools"><button id="reload" class="primary">Odśwież kanały</button><button id="import">Wczytaj własne M3U</button><input id="file" type="file" accept=".m3u,.m3u8,text/plain" hidden></div>
+ <div class="tools"><button id="reload" class="primary">Odśwież kanały</button><button id="scan">Skanuj listę</button><button id="import">Wczytaj własne M3U</button><input id="file" type="file" accept=".m3u,.m3u8,text/plain" hidden></div><div id="report" class="sub" aria-live="polite"></div>
  <div class="sub">Katalog zawiera kanały z podłączonej playlisty. Dodawaj tylko transmisje udostępnione legalnie przez nadawców lub właścicieli praw.</div>
 </section>
 <aside class="panel">
@@ -45,6 +45,9 @@ function parseM3U(text){const lines=text.replace(/^\uFEFF/,'').split(/\r?\n/);co
 function render(){const q=$('search').value.toLocaleLowerCase('pl');const groups=['Wszystkie',...new Set(channels.map(c=>c.group).sort((a,b)=>a.localeCompare(b,'pl')))];$('filters').innerHTML='';groups.forEach(g=>{const b=document.createElement('button');b.textContent=g;b.className=g===activeGroup?'active':'';b.onclick=()=>{activeGroup=g;render()};$('filters').append(b)});const filtered=channels.filter(c=>(activeGroup==='Wszystkie'||c.group===activeGroup)&&(c.name.toLocaleLowerCase('pl').includes(q)||c.group.toLocaleLowerCase('pl').includes(q)));$('count').textContent='('+filtered.length+')';const list=$('channels');list.innerHTML='';if(!filtered.length){list.innerHTML='<div class="empty">Brak pasujących kanałów.</div>';return}filtered.forEach(c=>{const b=document.createElement('button');b.className='channel'+(c.url===activeUrl?' active':'');const logo=document.createElement('span');logo.className='logo';logo.textContent=c.name.slice(0,1).toUpperCase();const info=document.createElement('span');info.style.minWidth='0';const name=document.createElement('span');name.className='cname';name.textContent=c.name;const group=document.createElement('div');group.className='cgroup';group.textContent=c.group;info.append(name,group);b.append(logo,info);b.onclick=()=>play(c);list.append(b)})}
 function play(c){activeUrl=c.url;$('current').textContent=c.name;$('placeholder').style.display='none';$('live').textContent='ŁĄCZENIE';const v=$('video');if(window.hlsPlayer){window.hlsPlayer.destroy();window.hlsPlayer=null}v.pause();v.removeAttribute('src');v.load();if(window.Hls&&Hls.isSupported()&&c.url.includes('.m3u8')){const h=new Hls({enableWorker:true,lowLatencyMode:false});window.hlsPlayer=h;h.loadSource(c.url);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});$('live').textContent='NA ŻYWO'});h.on(Hls.Events.ERROR,(_,d)=>{if(d.fatal)$('live').textContent='BŁĄD ŹRÓDŁA'})}else{v.src=c.url;v.play().then(()=>$('live').textContent='NA ŻYWO').catch(()=>$('live').textContent='NIEOBSŁUGIWANY')}render()}
 async function load(){ $('status').textContent='Pobieranie…';try{const r=await fetch(PLAYLIST,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);channels=parseM3U(await r.text());activeGroup='Wszystkie';render();$('status').textContent='Połączono • '+channels.length+' kanałów'}catch(e){$('status').textContent='Nie udało się pobrać playlisty';$('channels').innerHTML='<div class="empty">Nie można pobrać listy. Użyj „Wczytaj własne M3U”.</div>'}}
-$('reload').onclick=load;$('search').oninput=render;$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;channels=parseM3U(await f.text());activeGroup='Wszystkie';render();$('status').textContent='Wczytano lokalnie • '+channels.length+' kanałów'};load();
+$('reload').onclick=load;$('search').oninput=render;
+$('scan').onclick=()=>{const ids=[...document.querySelectorAll('#channels .channel')];const duplicateNames=new Map();channels.forEach(c=>duplicateNames.set(c.name,(duplicateNames.get(c.name)||0)+1));const sameName=[...duplicateNames.values()].filter(n=>n>1).reduce((a,n)=>a+n-1,0);const noHttps=channels.filter(c=>!/^https?:\\/\\//i.test(c.url)).length;$('report').textContent='Skan lokalny: '+channels.length+' wpisów • '+sameName+' powtórzonych nazw (mogą mieć różne streamy) • '+noHttps+' adresów spoza HTTP/HTTPS. To nie jest test działania serwera ani legalności transmisji.';};
+let installPrompt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;$('install').hidden=false;});$('install').onclick=async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('install').hidden=true;};
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;channels=parseM3U(await f.text());activeGroup='Wszystkie';render();$('status').textContent='Wczytano lokalnie • '+channels.length+' kanałów'};load();
 </script>
 </body></html>
