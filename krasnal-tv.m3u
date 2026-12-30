@@ -1,8 +1,8 @@
 #EXTM3U x-tvg-url="https://epg.ovh/pl.xml"
 
-# DZIECIECE
+# DZIECIĘCE
 #EXTINF:-1 tvg-id="4FunKids.pl@SD" tvg-name="4 Fun Kids" group-title="Dziecięce",4FUN KIDS
-https://stream.4fun.tv:8889/hls/4fk.m3u8
+https://stream.4fun.tv:8889/hd/kids_hd_high.m3u8
 
 # MUZYCZNE
 #EXTINF:-1 tvg-id="4FunTV.pl@SD" tvg-name="4FUN TV" group-title="Muzyczne",4FUN TV
@@ -26,6 +26,6 @@ http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpwarszawa
 #EXTINF:-1 tvg-name="TVP Info" group-title="Informacyjne",TVP Info
 http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpinfo
 
-# OGOLNE I PUBLICZNE
+# OGÓLNE I PUBLICZNE
 #EXTINF:-1 tvg-id="TVPPolonia.pl@SD" tvg-name="TVP Polonia" group-title="Ogólne",TVP Polonia
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playlist.m3u8
