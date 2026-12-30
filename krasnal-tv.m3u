@@ -163,3 +163,7 @@ https://live-ch1.trwam.cf.insyscd.net/out/v1/b99041a282774d4a8fe84a54243af5de/tr
 # NICKELodeon Polska
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="Dziecięce",Nickelodeon
 http://185.236.229.62:9981/play/a067
+
+# DISNEY XD
+#EXTINF:-1 tvg-name="Disney XD" group-title="Dziecięce",Disney XD
+http://185.236.229.62:9981/play/a07c
