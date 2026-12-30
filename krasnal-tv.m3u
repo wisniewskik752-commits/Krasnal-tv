@@ -41,3 +41,27 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tvp_polonia/live.livx/playl
 https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
 #EXTINF:-1 tvg-name="Telewizja Biznesowa" group-title="Ogólne",Telewizja Biznesowa
 https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8
+
+# OGÓLNODOSTĘPNE / REGIONALNE
+#EXTINF:-1 tvg-id="TVPuls.pl@SD" tvg-name="TV Puls" group-title="Ogólne",TV Puls
+https://edge01.cdn.emitel.pl/bpk-tv/Puls_HD/hbbtv-hls/index.m3u8
+#EXTINF:-1 tvg-id="TVASTA.pl@SD" tvg-name="TV ASTA" group-title="Regionalne",TV ASTA
+https://5cce8c6f0e84c.streamlock.net/LiveCast/smil:PlayStream9.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="SferaTV.pl@SD" tvg-name="Sfera TV" group-title="Regionalne",Sfera TV
+https://stream.sferatv.pl/sferatvlive/live.m3u8
+#EXTINF:-1 tvg-id="TelewizjaImperium.pl@SD" tvg-name="Telewizja Imperium" group-title="Regionalne",Telewizja Imperium
+https://str10.imperiummedia.pl/TVIMPERIUM/index.m3u8
+#EXTINF:-1 tvg-id="TVKujawy.pl@SD" tvg-name="TV Kujawy" group-title="Regionalne",TV Kujawy
+http://stream.tvkujawy.pl:8080/live/broadcast.m3u8
+#EXTINF:-1 tvg-id="TVKStella.pl@SD" tvg-name="TVK Stella" group-title="Regionalne",TVK Stella
+https://stream.tvkstella.pl/stella/stella.m3u8
+#EXTINF:-1 tvg-id="TVRegionalnaLubin.pl@SD" tvg-name="TV Regionalna Lubin" group-title="Regionalne",TV Regionalna Lubin
+https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd.m3u8
+#EXTINF:-1 tvg-id="SuperExpressTV.pl@FAST" tvg-name="Super Express TV" group-title="Informacyjne",Super Express TV
+https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
+#EXTINF:-1 tvg-id="TBNPolska.pl@SD" tvg-name="TBN Polska" group-title="Ogólne",TBN Polska
+https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
+#EXTINF:-1 tvg-id="RemontyTV.pl@HD" tvg-name="Remonty TV" group-title="Ogólne",Remonty TV
+https://prx-y5cf8.4vod.tv/playout/repl-abr67/index.m3u8
+#EXTINF:-1 tvg-id="RadioClubDJTV.pl@HD" tvg-name="Radio Club DJ TV" group-title="Muzyczne",Radio Club DJ TV
+https://radioclubdj.pro/stream/tv.m3u8
