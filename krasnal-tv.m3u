@@ -212,3 +212,260 @@ https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/
 # DODATKOWY KANAŁ FAST - ŹRÓDŁO DO SPRAWDZENIA
 #EXTINF:-1 tvg-id="TNAWrestlingChannel.pl@SD" tvg-name="TNA Wrestling Channel" group-title="Sport",TNA Wrestling Channel [NIEZWERYFIKOWANY]
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
+
+# DODANE Z LISTY FREE-TV/IPTV - NIEZWERYFIKOWANE W KODI
+# Wpisy do sprawdzenia; dzialanie streamow nie zostalo przetestowane.
+#EXTINF:-1 tvg-id="4FunDance.pl" tvg-name="4 Fun Dance" group-title="Do weryfikacji",4 Fun Dance [NIEZWERYFIKOWANY]
+http://92.114.85.87:8018/play/a00k/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNBlack.pl" tvg-name="AXN Black" group-title="Do weryfikacji",AXN Black [NIEZWERYFIKOWANY]
+http://92.114.85.87:8014/play/a00h/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNBlack.us" tvg-name="AXN Black Poland" group-title="Do weryfikacji",AXN Black Poland [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/axn-black/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNPoland.pl" tvg-name="AXN Poland" group-title="Do weryfikacji",AXN Poland [NIEZWERYFIKOWANY]
+http://92.114.85.87:8015/play/a00f/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNWhite.pl" tvg-name="AXN White" group-title="Do weryfikacji",AXN White [NIEZWERYFIKOWANY]
+http://92.114.85.87:8014/play/a004/index.m3u8
+
+#EXTINF:-1 tvg-id="AXNWhite.us" tvg-name="AXN White Poland" group-title="Do weryfikacji",AXN White Poland [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/axn-white/index.m3u8
+
+#EXTINF:-1 tvg-id="BTB.pl" tvg-name="BTB HD" group-title="Do weryfikacji",BTB HD [NIEZWERYFIKOWANY]
+https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
+
+#EXTINF:-1 tvg-id="CANALPlus360.pl" tvg-name="CANAL+ 360" group-title="Do weryfikacji",CANAL+ 360 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8019/play/a003/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusDomo.pl" tvg-name="Canal+ Domo" group-title="Do weryfikacji",Canal+ Domo [NIEZWERYFIKOWANY]
+http://92.114.85.87:8019/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-id="CanalPlusKuchnia.pl" tvg-name="Canal+ Kuchnia" group-title="Do weryfikacji",Canal+ Kuchnia [NIEZWERYFIKOWANY]
+http://92.114.85.87:8019/play/a009/index.m3u8
+
+#EXTINF:-1 tvg-id="CBeebies.pl" tvg-name="CBeebies" group-title="Do weryfikacji",CBeebies [NIEZWERYFIKOWANY]
+http://92.114.85.87:8017/play/a004/index.m3u8
+
+#EXTINF:-1 tvg-id="CrimePlusInvestigationPolsat.pl" tvg-name="Crime + Investigation Polsat" group-title="Do weryfikacji",Crime + Investigation Polsat [NIEZWERYFIKOWANY]
+http://92.114.85.87:8015/play/a00d/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoPoloMusic.pl" tvg-name="Disco Polo Music" group-title="Do weryfikacji",Disco Polo Music [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/disco-polo-music/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyChannel.pl" tvg-name="Disney Channel HD" group-title="Do weryfikacji",Disney Channel HD [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/disney-channel-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="DisneyXD.pl" tvg-name="Disney XD" group-title="Do weryfikacji",Disney XD [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/disney-xd/index.m3u8
+
+#EXTINF:-1 tvg-id="ElevenSports1.pl" tvg-name="Eleven Sports 1" group-title="Do weryfikacji",Eleven Sports 1 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8002/play/a00e/index.m3u8
+
+#EXTINF:-1 tvg-id="ElevenSports2.pl" tvg-name="Eleven Sports 2" group-title="Do weryfikacji",Eleven Sports 2 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8002/play/a00f/index.m3u8
+
+#EXTINF:-1 tvg-id="ElevenSports3.pl" tvg-name="Eleven Sports 3" group-title="Do weryfikacji",Eleven Sports 3 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8002/play/a00g/index.m3u8
+
+#EXTINF:-1 tvg-id="ElevenSports4.pl" tvg-name="Eleven Sports 4" group-title="Do weryfikacji",Eleven Sports 4 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8002/play/a00h/index.m3u8
+
+#EXTINF:-1 tvg-id="EskaRockTV.pl" tvg-name="Eska Rock TV" group-title="Do weryfikacji",Eska Rock TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8016/play/a005/index.m3u8
+
+#EXTINF:-1 tvg-id="EskaTV.pl" tvg-name="Eska TV" group-title="Do weryfikacji",Eska TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8018/play/a00h/index.m3u8
+
+#EXTINF:-1 tvg-id="EskaTVExtra.pl" tvg-name="Eska TV Extra" group-title="Do weryfikacji",Eska TV Extra [NIEZWERYFIKOWANY]
+http://92.114.85.87:8016/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-id="FightBox.nl" tvg-name="FightBox Poland" group-title="Do weryfikacji",FightBox Poland [NIEZWERYFIKOWANY]
+http://92.114.85.87:8003/play/a00b/index.m3u8
+
+#EXTINF:-1 tvg-id="FILMBOXPlusAction.pl" tvg-name="FILMBOX+ Action" group-title="Do weryfikacji",FILMBOX+ Action [NIEZWERYFIKOWANY]
+http://92.114.85.87:8008/play/a007/index.m3u8
+
+#EXTINF:-1 tvg-id="FILMBOXPlusComedy.pl" tvg-name="FILMBOX+ Comedy" group-title="Do weryfikacji",FILMBOX+ Comedy [NIEZWERYFIKOWANY]
+http://92.114.85.87:8008/play/a009/index.m3u8
+
+#EXTINF:-1 tvg-id="FILMBOXPlusEmotion.pl" tvg-name="FILMBOX+ Emotion" group-title="Do weryfikacji",FILMBOX+ Emotion [NIEZWERYFIKOWANY]
+http://92.114.85.87:8008/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-id="FILMBOXPlusFestival.pl" tvg-name="FILMBOX+ Festival Poland" group-title="Do weryfikacji",FILMBOX+ Festival Poland [NIEZWERYFIKOWANY]
+http://92.114.85.87:8018/play/a009/index.m3u8
+
+#EXTINF:-1 tvg-id="FILMBOXPlusHits.pl" tvg-name="FILMBOX+ Hits" group-title="Do weryfikacji",FILMBOX+ Hits [NIEZWERYFIKOWANY]
+http://92.114.85.87:8008/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="FokusTV.pl" tvg-name="Fokus TV" group-title="Do weryfikacji",Fokus TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8018/play/a00i/index.m3u8
+
+#EXTINF:-1 tvg-id="Fox.pl" tvg-name="Fox" group-title="Do weryfikacji",Fox [NIEZWERYFIKOWANY]
+http://92.114.85.87:8015/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="HardKnocksFightingChampionship.pl" tvg-name="Hard Knocks Fighting Championship" group-title="Do weryfikacji",Hard Knocks Fighting Championship [NIEZWERYFIKOWANY]
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
+
+#EXTINF:-1 tvg-id="HBO2.pl" tvg-name="HBO 2" group-title="Do weryfikacji",HBO 2 [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="HBO3.pl" tvg-name="HBO 3" group-title="Do weryfikacji",HBO 3 [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/hbo-3-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="History.pl" tvg-name="History" group-title="Do weryfikacji",History [NIEZWERYFIKOWANY]
+http://92.114.85.87:8015/play/a00c/index.m3u8
+
+#EXTINF:-1 tvg-id="Mango.pl" tvg-name="Mango" group-title="Do weryfikacji",Mango [NIEZWERYFIKOWANY]
+https://lb2.pluscdn.pl/ch/1580235/3496/hls/a149fc4b/masterlist.m3u8
+
+#EXTINF:-1 tvg-id="NatGeoPeople.pl" tvg-name="Nat Geo People" group-title="Do weryfikacji",Nat Geo People [NIEZWERYFIKOWANY]
+http://92.114.85.87:8016/play/a003/index.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographic.pl" tvg-name="National Geographic" group-title="Do weryfikacji",National Geographic [NIEZWERYFIKOWANY]
+http://92.114.85.87:8006/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="NewsmaxPolska.pl" tvg-name="Newsmax Polska" group-title="Do weryfikacji",Newsmax Polska [NIEZWERYFIKOWANY]
+http://92.114.85.87:8014/play/a006/index.m3u8
+
+#EXTINF:-1 tvg-id="NewTV.pl" tvg-name="NewTV" group-title="Do weryfikacji",NewTV [NIEZWERYFIKOWANY]
+https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
+
+#EXTINF:-1 tvg-id="NickJr.pl" tvg-name="Nick Jr." group-title="Do weryfikacji",Nick Jr. [NIEZWERYFIKOWANY]
+http://92.114.85.87:8013/play/a004/index.m3u8
+
+#EXTINF:-1 tvg-id="Nickelodeon.pl" tvg-name="Nickelodeon" group-title="Do weryfikacji",Nickelodeon [NIEZWERYFIKOWANY]
+http://92.114.85.87:8013/play/a005/index.m3u8
+
+#EXTINF:-1 tvg-id="Nicktoons.pl" tvg-name="Nicktoons" group-title="Do weryfikacji",Nicktoons [NIEZWERYFIKOWANY]
+http://92.114.85.87:8013/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-id="NowaTV.pl" tvg-name="Nowa TV" group-title="Do weryfikacji",Nowa TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8001/play/a013/index.m3u8
+
+#EXTINF:-1 tvg-id="Polonia1.pl" tvg-name="Polonia 1" group-title="Do weryfikacji",Polonia 1 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8012/play/a006/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatJimJam.pl" tvg-name="Polsat JimJam" group-title="Do weryfikacji",Polsat JimJam [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/jimjam/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatMusic.pl" tvg-name="Polsat Music" group-title="Do weryfikacji",Polsat Music [NIEZWERYFIKOWANY]
+http://92.114.85.87:8001/play/a00z/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatNews2.pl" tvg-name="Polsat News 2" group-title="Do weryfikacji",Polsat News 2 [NIEZWERYFIKOWANY]
+https://cdn-s-lb2.pluscdn.pl/lv/1533809/392/dash/3de17d4a/live.mpd
+
+#EXTINF:-1 tvg-id="PolsatNews.pl" tvg-name="Polsat News" group-title="Do weryfikacji",Polsat News [NIEZWERYFIKOWANY]
+https://cdn-s-lb2.pluscdn.pl/lv/1517830/349/hls/f03a76f3/masterlist.m3u8
+
+#EXTINF:-1 tvg-id="PolsatNewsPolityka.pl" tvg-name="Polsat News Polityka" group-title="Do weryfikacji",Polsat News Polityka [NIEZWERYFIKOWANY]
+https://cdn-s-lb2.pluscdn.pl/lv/1511888/322/hls/bd3b0bfe/masterlist.m3u8
+
+#EXTINF:-1 tvg-id="PolsatRodzina.pl" tvg-name="Polsat Rodzina HD" group-title="Do weryfikacji",Polsat Rodzina HD [NIEZWERYFIKOWANY]
+http://92.114.85.87:8014/play/a00i/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatSeriale.pl" tvg-name="Polsat Seriale HD" group-title="Do weryfikacji",Polsat Seriale HD [NIEZWERYFIKOWANY]
+http://92.114.85.87:8014/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatViasatExplore.pl" tvg-name="Polsat Viasat Explore" group-title="Do weryfikacji",Polsat Viasat Explore [NIEZWERYFIKOWANY]
+http://92.114.85.87:8014/play/a00g/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatViasatHistory.pl" tvg-name="Polsat Viasat History" group-title="Do weryfikacji",Polsat Viasat History [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="PolsatViasatNature.pl" tvg-name="Polsat Viasat Nature" group-title="Do weryfikacji",Polsat Viasat Nature [NIEZWERYFIKOWANY]
+http://92.114.85.87:8016/play/a004/index.m3u8
+
+#EXTINF:-1 tvg-id="Puls2.pl" tvg-name="Puls 2" group-title="Do weryfikacji",Puls 2 [NIEZWERYFIKOWANY]
+https://edge01.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8
+
+#EXTINF:-1 tvg-id="RomanceTV.pl" tvg-name="Romance TV" group-title="Do weryfikacji",Romance TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8009/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="SciFi.pl" tvg-name="Sci Fi" group-title="Do weryfikacji",Sci Fi [NIEZWERYFIKOWANY]
+http://92.114.85.87:8003/play/a007/index.m3u8
+
+#EXTINF:-1 tvg-id="StarsTV.pl" tvg-name="Stars TV" group-title="Do weryfikacji",Stars TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8001/play/a00o/index.m3u8
+
+#EXTINF:-1 tvg-id="StopklatkaTV.pl" tvg-name="Stopklatka TV" group-title="Do weryfikacji",Stopklatka TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8018/play/a004/index.m3u8
+
+#EXTINF:-1 tvg-id="SundanceTV.pl" tvg-name="Sundance TV" group-title="Do weryfikacji",Sundance TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8003/play/a004/index.m3u8
+
+#EXTINF:-1 tvg-id="SuperPolsat.pl" tvg-name="Super Polsat" group-title="Do weryfikacji",Super Polsat [NIEZWERYFIKOWANY]
+http://92.114.85.87:8004/play/a00c/index.m3u8
+
+#EXTINF:-1 tvg-id="Tele5.pl" tvg-name="Tele5" group-title="Do weryfikacji",Tele5 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8012/play/a005/index.m3u8
+
+#EXTINF:-1 tvg-id="TeletoonPlus.pl" tvg-name="Teletoon+ HD" group-title="Do weryfikacji",Teletoon+ HD [NIEZWERYFIKOWANY]
+http://92.114.85.87:8009/play/a006/index.m3u8
+
+#EXTINF:-1 tvg-id="TelewizjaLuban.pl" tvg-name="Telewizja Luban" group-title="Do weryfikacji",Telewizja Luban [NIEZWERYFIKOWANY]
+http://stream.herissons.cloud/hls/tvluban.m3u8
+
+#EXTINF:-1 tvg-id="TelewizjaRegionalnaZary.pl" tvg-name="Telewizja Regionalna Zary" group-title="Do weryfikacji",Telewizja Regionalna Zary [NIEZWERYFIKOWANY]
+https://tvregfull.mailfull.pl/tvregfull/memfs/e64b3e05-649c-4939-9ff6-584e79285ccd_output_0.m3u8
+
+#EXTINF:-1 tvg-id="TelewizjaRelax.pl" tvg-name="Telewizja Relax" group-title="Do weryfikacji",Telewizja Relax [NIEZWERYFIKOWANY]
+https://srv1.streamingo.pl/memfs/be50f17e-6579-4bdf-86b1-31207aec85b8.m3u8
+
+#EXTINF:-1 tvg-id="TNAWrestlingChannel.pl" tvg-name="TNA Wrestling Channel" group-title="Do weryfikacji",TNA Wrestling Channel [NIEZWERYFIKOWANY]
+https://jmp2.uk/plu-59b722526996084038c01e1b.m3u8
+
+#EXTINF:-1 tvg-id="TravelChannel.pl" tvg-name="Travel Channel" group-title="Do weryfikacji",Travel Channel [NIEZWERYFIKOWANY]
+http://92.114.85.87:8011/play/a00d/index.m3u8
+
+#EXTINF:-1 tvg-id="TV4.pl" tvg-name="TV4" group-title="Do weryfikacji",TV4 [NIEZWERYFIKOWANY]
+https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd
+
+#EXTINF:-1 tvg-id="TVOkazje.pl" tvg-name="TV Okazje" group-title="Do weryfikacji",TV Okazje [NIEZWERYFIKOWANY]
+http://92.114.85.87:8014/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-id="TVRepublika.pl" tvg-name="TV Republika" group-title="Do weryfikacji",TV Republika [NIEZWERYFIKOWANY]
+http://92.114.85.87:8018/play/a008/index.m3u8
+
+#EXTINF:-1 tvg-id="TVTorun.pl" tvg-name="TV Torun" group-title="Do weryfikacji",TV Torun [NIEZWERYFIKOWANY]
+http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPABC.pl" tvg-name="TVP ABC" group-title="Do weryfikacji",TVP ABC [NIEZWERYFIKOWANY]
+http://92.114.85.87:8002/play/a00b/index.m3u8
+
+#EXTINF:-1 tvg-id="TVPHistoria.pl" tvg-name="TVP Historia" group-title="Do weryfikacji",TVP Historia [NIEZWERYFIKOWANY]
+http://92.114.85.87:8002/play/a00d/index.m3u8
+
+#EXTINF:-1 tvg-id="TVPInfo.pl" tvg-name="TVP Info" group-title="Do weryfikacji",TVP Info [NIEZWERYFIKOWANY]
+https://dash4.antik.sk/live/test_tvp_info/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPKultura.pl" tvg-name="TVP Kultura" group-title="Do weryfikacji",TVP Kultura [NIEZWERYFIKOWANY]
+http://92.114.85.87:8006/play/a007/index.m3u8
+
+#EXTINF:-1 tvg-id="TVPPolonia.pl" tvg-name="TVP Polonia" group-title="Do weryfikacji",TVP Polonia [NIEZWERYFIKOWANY]
+https://dash2.antik.sk/live/test_tvp_polonia/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TVPRozrywka.pl" tvg-name="TVP Rozrywka" group-title="Do weryfikacji",TVP Rozrywka [NIEZWERYFIKOWANY]
+http://185.227.34.179:8080/tvp-rozrywka/index.m3u8
+
+#EXTINF:-1 tvg-id="TVPSeriale.pl" tvg-name="TVP Seriale" group-title="Do weryfikacji",TVP Seriale [NIEZWERYFIKOWANY]
+http://92.114.85.87:8019/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="TVPWorld.pl" tvg-name="TVP World" group-title="Do weryfikacji",TVP World [NIEZWERYFIKOWANY]
+https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-name="Viasat Epic Drama Poland" group-title="Do weryfikacji",Viasat Epic Drama Poland [NIEZWERYFIKOWANY]
+http://92.114.85.87:8001/play/a00x/index.m3u8
+
+#EXTINF:-1 tvg-id="VOXMusicTV.pl" tvg-name="VOX Music TV" group-title="Do weryfikacji",VOX Music TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8016/play/a00a/index.m3u8
+
+#EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-name="World Poker Tour Poland" group-title="Do weryfikacji",World Poker Tour Poland [NIEZWERYFIKOWANY]
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
+
+#EXTINF:-1 tvg-id="Wydarzenia24.pl" tvg-name="Wydarzenia 24" group-title="Do weryfikacji",Wydarzenia 24 [NIEZWERYFIKOWANY]
+http://92.114.85.87:8016/play/a007/index.m3u8
+
+#EXTINF:-1 tvg-id="ZoomTV.pl" tvg-name="Zoom TV" group-title="Do weryfikacji",Zoom TV [NIEZWERYFIKOWANY]
+http://92.114.85.87:8001/play/a00y/index.m3u8
