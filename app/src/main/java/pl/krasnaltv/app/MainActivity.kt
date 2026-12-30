@@ -9,6 +9,7 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ListView
+import android.widget.Spinner
 import android.widget.TextView
 import android.widget.Toast
 import androidx.media3.common.MediaItem
@@ -32,6 +33,8 @@ class MainActivity : Activity() {
     private lateinit var playerView: PlayerView
     private lateinit var searchBox: EditText
     private lateinit var listView: ListView
+    private lateinit var groupSpinner: Spinner
+    private lateinit var groupAdapter: ArrayAdapter<String>
     private lateinit var status: TextView
     private lateinit var selected: TextView
     private lateinit var adapter: ArrayAdapter<String>
@@ -99,12 +102,21 @@ class MainActivity : Activity() {
             text = "Odśwież"
             setOnClickListener { refreshCatalog() }
         }
-        val all = Button(this).apply {
-            text = "Wszystkie"
-            setOnClickListener { activeGroup = "Wszystkie"; renderChannels() }
+        groupAdapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, mutableListOf("Wszystkie")).also {
+            it.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
+        }
+        groupSpinner = Spinner(this).apply {
+            adapter = groupAdapter
+            onItemSelectedListener = object : android.widget.AdapterView.OnItemSelectedListener {
+                override fun onItemSelected(parent: android.widget.AdapterView<*>?, view: android.view.View?, position: Int, id: Long) {
+                    activeGroup = groupAdapter.getItem(position) ?: "Wszystkie"
+                    renderChannels()
+                }
+                override fun onNothingSelected(parent: android.widget.AdapterView<*>?) = Unit
+            }
         }
         actions.addView(refresh, LinearLayout.LayoutParams(0, dp(48), 1f))
-        actions.addView(all, LinearLayout.LayoutParams(0, dp(48), 1f))
+        actions.addView(groupSpinner, LinearLayout.LayoutParams(0, dp(48), 1.5f))
         listView = ListView(this).apply {
             dividerHeight = dp(1)
             setBackgroundColor(0xFF111A2B.toInt())
@@ -131,6 +143,7 @@ class MainActivity : Activity() {
             runCatching { parseM3u(cache.readText()) }.getOrNull()?.let { cached ->
                 channels.clear()
                 channels.addAll(cached)
+                updateGroups()
                 renderChannels()
                 status.text = "Katalog z pamięci podręcznej • ${channels.size} kanałów"
             }
@@ -150,6 +163,7 @@ class MainActivity : Activity() {
                     channels.clear()
                     channels.addAll(parsed)
                     activeGroup = "Wszystkie"
+                    updateGroups()
                     renderChannels()
                     status.text = "Katalog zaktualizowany • ${channels.size} kanałów"
                 }
@@ -206,6 +220,16 @@ class MainActivity : Activity() {
         return result
     }
 
+    private fun updateGroups() {
+        val groups = listOf("Wszystkie") + channels.map { it.group }.distinct().sorted()
+        groupAdapter.clear()
+        groupAdapter.addAll(groups)
+        groupAdapter.notifyDataSetChanged()
+        val selectedIndex = groups.indexOf(activeGroup).let { if (it >= 0) it else 0 }
+        groupSpinner.setSelection(selectedIndex, false)
+        activeGroup = groups[selectedIndex]
+    }
+
     private fun renderChannels() {
         val query = searchBox.text.toString().trim()
         visibleChannels = channels.filter {
@@ -213,7 +237,7 @@ class MainActivity : Activity() {
                 (it.name.contains(query, true) || it.group.contains(query, true))
         }
         adapter.clear()
-        adapter.addAll(visibleChannels.map { "${it.name}\n${it.group}" })
+        adapter.addAll(visibleChannels.map { "${it.name}  •  ${it.group}" })
         adapter.notifyDataSetChanged()
     }
 
