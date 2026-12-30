@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="https://epg.ovh/pl.xml"
+# KRASNAL TV
+# Wlasna playlista do Kodi.
+# Dodawaj tylko legalne, publicznie dostepne transmisje.
+# Format wpisu:
+#EXTINF:-1 tvg-id="ID_Z_EPG" tvg-name="Nazwa kanalu" group-title="Dzieciece",Nazwa kanalu
+#https://ADRES-LEGALNEJ-TRANSMISJI.m3u8
