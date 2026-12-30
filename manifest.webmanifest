@@ -1,0 +1,13 @@
+{
+  "name": "KRASNAL TV",
+  "short_name": "KRASNAL TV",
+  "description": "Odtwarzacz kanałów z własnej playlisty M3U",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d18",
+  "theme_color": "#090d18",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
