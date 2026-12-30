@@ -65,3 +65,11 @@ https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
 https://prx-y5cf8.4vod.tv/playout/repl-abr67/index.m3u8
 #EXTINF:-1 tvg-id="RadioClubDJTV.pl@HD" tvg-name="Radio Club DJ TV" group-title="Muzyczne",Radio Club DJ TV
 https://radioclubdj.pro/stream/tv.m3u8
+
+# DODATKOWE KANAŁY REGIONALNE
+#EXTINF:-1 tvg-id="BialogardzkaTelewizjaKablowa.pl" tvg-name="Białogardzka Telewizja Kablowa" group-title="Regionalne",Białogardzka Telewizja Kablowa
+https://bsmbialogard.pl/live/index.m3u8
+#EXTINF:-1 tvg-id="TVKSMNT.pl@HD" tvg-name="TVK SMNT" group-title="Regionalne",TVK SMNT
+https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
+#EXTINF:-1 tvg-id="TelewizjaLuban.pl@SD" tvg-name="Telewizja Lubań" group-title="Regionalne",Telewizja Lubań
+https://stream.herissons.cloud/hls/tvluban.m3u8
