@@ -1,19 +1,30 @@
 # KRASNAL TV Android
 
-Native Android application project for phones and Android TV devices.
+Natywna aplikacja Android dla telefonów i urządzeń Android TV. To nie jest strona WWW opakowana w WebView.
 
-## Prototype 0.1.0
-- Native Android screen, not a browser wrapper.
-- Reads the project's public M3U playlist.
-- Searchable channel list with category metadata.
-- HLS playback through AndroidX Media3.
-- Local M3U cache: refreshed after 6 hours; saved list remains available offline.
-- EPG XML cache: refreshed after 12 hours.
+## Co zawiera prototyp
 
-This first prototype caches the catalogue and EPG file only. It does not cache live HLS segments yet, because stale live segments can delay playback or break live timelines. Playback depends on the stream provider, network, DRM and regional restrictions.
+- odtwarzacz HLS oparty na AndroidX Media3,
+- pobieranie playlisty M3U z repozytorium,
+- wyszukiwanie kanałów,
+- pamięć podręczna playlisty na wypadek braku internetu,
+- pobieranie i lokalna pamięć podręczna pliku XMLTV EPG.
 
-## Build APK
-Open GitHub Actions and run the workflow named Build KRASNAL TV Android. Download the krasnal-tv-debug-apk artifact after a successful run. This is a debug build for testing, not a signed Play Store release.
+## Jak pobrać APK na telefonie
 
-Playlist: https://raw.githubusercontent.com/wisniewskik752-commits/Krasnal-tv/main/krasnal-tv.m3u
-EPG: https://epg.ovh/pl.xml
+1. Otwórz zakładkę **Actions** w repozytorium.
+2. Wybierz **Build KRASNAL TV Android**.
+3. Uruchom **Run workflow** albo otwórz najnowszy przebieg uruchomiony po zmianie kodu.
+4. Poczekaj, aż wszystkie kroki zakończą się statusem **Success**.
+5. W sekcji **Artifacts** pobierz **KRASNAL-TV-APK** i rozpakuj ZIP.
+6. Zainstaluj plik `app-debug.apk` na telefonie.
+
+Gotowy plik APK jest też dołączany do wersji beta w zakładce **Releases**. Link do pobrania pojawi się dopiero po udanym buildzie.
+
+## Budowanie
+
+Projekt używa Android Gradle Plugin 8.7.3, Gradle 8.9 i JDK 17. Workflow konfiguruje te wersje automatycznie i uruchamia `gradle clean assembleDebug`.
+
+## Ważne
+
+To testowa kompilacja debug, nie podpisane wydanie do Google Play. Odtwarzanie kanałów zależy od dostępności i zgodności źródeł. Aplikacja nie omija DRM, geoblokad ani ograniczeń dostawców.
