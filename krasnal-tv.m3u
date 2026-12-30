@@ -87,3 +87,33 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-pl/26382/index.m3u8
 https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8
 #EXTINF:-1 tvg-id="BTB3.pl@HD" tvg-name="BTB 3" group-title="Ogólne",BTB 3
 https://emisja3.btb.j00r.us/iptv/session/3/live.m3u8
+
+# KOLEJNE ODDZIAŁY TVP 3
+#EXTINF:-1 tvg-name="TVP 3 Gdańsk" group-title="Regionalne",TVP 3 Gdańsk
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpgdansk
+#EXTINF:-1 tvg-name="TVP 3 Gorzów Wielkopolski" group-title="Regionalne",TVP 3 Gorzów Wielkopolski
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpgorzow
+#EXTINF:-1 tvg-name="TVP 3 Katowice" group-title="Regionalne",TVP 3 Katowice
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpkatowice
+#EXTINF:-1 tvg-name="TVP 3 Kielce" group-title="Regionalne",TVP 3 Kielce
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpkielce
+#EXTINF:-1 tvg-name="TVP 3 Kraków" group-title="Regionalne",TVP 3 Kraków
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpkrakow
+#EXTINF:-1 tvg-name="TVP 3 Łódź" group-title="Regionalne",TVP 3 Łódź
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvplodz
+#EXTINF:-1 tvg-name="TVP 3 Lublin" group-title="Regionalne",TVP 3 Lublin
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvplublin
+#EXTINF:-1 tvg-name="TVP 3 Olsztyn" group-title="Regionalne",TVP 3 Olsztyn
+http://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpolsztyn
+
+# DODATKOWE KANAŁY BEZPŁATNE / FAST
+#EXTINF:-1 tvg-name="BTB Info" group-title="Informacyjne",BTB Info
+https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
+#EXTINF:-1 tvg-name="Twoja.TV" group-title="Ogólne",Twoja.TV
+https://stream.twoja.tv/ttv_hls/live.m3u8
+#EXTINF:-1 tvg-name="Radio Czwórka TV" group-title="Muzyczne",Radio Czwórka TV
+https://stream14.polskieradio.pl/pr4_video/video_pr4.stream/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio RAM TV" group-title="Muzyczne",Radio RAM TV
+https://1888165924.rsc.cdn77.org/live/RadioRAM/playlist.m3u8
+#EXTINF:-1 tvg-name="Red Carpet TV International" group-title="Filmowe",Red Carpet TV International
+https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8
