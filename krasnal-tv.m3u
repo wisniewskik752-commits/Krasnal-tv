@@ -175,3 +175,16 @@ https://streamer.filmowo.xyz/memfs/a9e785bf-54f7-4a9d-be03-1ad6ace02cd3.m3u8
 # DISNEY JUNIOR
 #EXTINF:-1 tvg-name="Disney Junior" group-title="Dziecięce",Disney Junior
 http://57.128.231.171:8080/277/index.m3u8
+
+# OSTRZEZENIE: transmisje testowe; dzialanie, pochodzenie i prawa do publicznej retransmisji nie zostaly niezaleznie zweryfikowane.
+# HBO 3 - stream niezweryfikowany
+#EXTINF:-1 tvg-name="HBO 3" group-title="Dziecięce",HBO 3 [NIEZWERYFIKOWANY]
+http://57.128.231.171:8080/246/index.m3u8
+
+# HBO 2 - stream niezweryfikowany
+#EXTINF:-1 tvg-name="HBO 2" group-title="Dziecięce",HBO 2 [NIEZWERYFIKOWANY]
+http://111.88.7.92:8000/play/a04y/index.m3u8
+
+# Nick Jr. - stream niezweryfikowany
+#EXTINF:-1 tvg-name="Nick Jr." group-title="Dziecięce",Nick Jr. [NIEZWERYFIKOWANY]
+https://cdn-main.lolokoko.tv/NickJr.stream/playlist.m3u8
