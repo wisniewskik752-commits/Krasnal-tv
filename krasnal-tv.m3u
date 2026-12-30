@@ -171,3 +171,7 @@ http://185.236.229.62:9981/play/a07c
 # NICKTOONS
 #EXTINF:-1 tvg-name="Nicktoons" group-title="Dziecięce",Nicktoons
 https://streamer.filmowo.xyz/memfs/a9e785bf-54f7-4a9d-be03-1ad6ace02cd3.m3u8
+
+# DISNEY JUNIOR
+#EXTINF:-1 tvg-name="Disney Junior" group-title="Dziecięce",Disney Junior
+http://57.128.231.171:8080/277/index.m3u8
