@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: krasnal-tv-android-build
+  cancel-in-progress: true
+
 jobs:
   build:
     name: Build installable APK
@@ -29,7 +33,7 @@ jobs:
         with:
           gradle-version: "8.9"
       - name: Build debug APK
-        run: gradle --no-daemon clean assembleDebug
+        run: gradle --no-daemon --parallel --build-cache assembleDebug
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
