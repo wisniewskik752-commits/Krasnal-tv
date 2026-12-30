@@ -159,3 +159,7 @@ https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/
 # KANAŁY RELIGIJNE
 #EXTINF:-1 tvg-id="TVTrwam.pl@SD" tvg-name="TV Trwam" group-title="Religijne",TV Trwam
 https://live-ch1.trwam.cf.insyscd.net/out/v1/b99041a282774d4a8fe84a54243af5de/trwamtv-live-ch1.mpd
+
+# NICKELodeon Polska
+#EXTINF:-1 tvg-name="Nickelodeon" group-title="Dziecięce",Nickelodeon
+http://185.236.229.62:9981/play/a067
