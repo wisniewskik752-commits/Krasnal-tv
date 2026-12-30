@@ -180,14 +180,10 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg0
 https://3ab76e42.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1Blb3BsZUFyZUF3ZXNvbWVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="RakutenViki.us" tvg-name="Rakuten Viki" group-title="Polskie i darmowe FAST",Rakuten Viki
 https://fd18f1cadd404894a31a3362c5f319bd.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_RakutenViki-1/playlist.m3u8
-#EXTINF:-1 tvg-id="Royalworld.pl" tvg-name="Royalworld" group-title="Polskie i darmowe FAST",Royalworld
-https://ac76260b1102416c93f3d20958bfeb4b.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-pl_Royalworld/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us" tvg-name="The Pet Collective" group-title="Polskie i darmowe FAST",The Pet Collective
 https://6ec8627d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1RoZVBldENvbGxlY3RpdmVfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="TopMoviesPolska.pl" tvg-name="Top Movies Polska" group-title="Polskie i darmowe FAST",Top Movies Polska
 https://top-movies-rakuten-tv-pl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6059/master.m3u8
-#EXTINF:-1 tvg-id="WorldBilliards.pl" tvg-name="World Billiards" group-title="Polskie i darmowe FAST",World Billiards
-https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 
 #EXTINF:-1 tvg-id="BelsatTV.pl" tvg-name="Belsat" group-title="Polskie i darmowe FAST",Belsat
 https://iptv.prosto.tv/ch171/index.m3u8
@@ -195,8 +191,6 @@ https://iptv.prosto.tv/ch171/index.m3u8
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
 # DODATKOWE KANAŁY FAST Z LISTY FREE-TV/IPTV
-#EXTINF:-1 tvg-id="GloryKickboxing.us" tvg-name="Glory Kickboxing" group-title="Sport",Glory Kickboxing
-https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="PFLMMA.us" tvg-name="PFL MMA" group-title="Sport",PFL MMA
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 #EXTINF:-1 tvg-id="StrongmanChampionsLeague.uk" tvg-name="Strongman Champions League" group-title="Sport",Strongman Champions League
@@ -204,14 +198,8 @@ https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
 
 # DODATKOWE KANAŁY FAST Z LISTY FREE-TV/IPTV
 # Źródła nie zostały przetestowane w Kodi; wpisy oznaczone jako NIEZWERYFIKOWANE.
-#EXTINF:-1 tvg-id="TOPBarca.pl" tvg-name="TOP Barca" group-title="Sport",TOP Barca [NIEZWERYFIKOWANY]
-https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
-#EXTINF:-1 tvg-id="WorldBilliards.pl" tvg-name="World Billiards" group-title="Sport",World Billiards [NIEZWERYFIKOWANY]
-https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 
 # DODATKOWY KANAŁ FAST - ŹRÓDŁO DO SPRAWDZENIA
-#EXTINF:-1 tvg-id="TNAWrestlingChannel.pl@SD" tvg-name="TNA Wrestling Channel" group-title="Sport",TNA Wrestling Channel [NIEZWERYFIKOWANY]
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
 
 # DODANE Z LISTY FREE-TV/IPTV - NIEZWERYFIKOWANE W KODI
 # Wpisy do sprawdzenia; dzialanie streamow nie zostalo przetestowane.
