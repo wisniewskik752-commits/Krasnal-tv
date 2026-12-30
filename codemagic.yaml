@@ -1,0 +1,23 @@
+workflows:
+  krasnal-tv-android:
+    name: KRASNAL TV Android APK
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    environment:
+      java: 17
+    scripts:
+      - name: Configure Android SDK
+        script: |
+          echo "sdk.dir=$ANDROID_SDK_ROOT" > "$CM_BUILD_DIR/local.properties"
+      - name: Build debug APK
+        script: |
+          gradle --no-daemon --parallel --build-cache assembleDebug
+      - name: Package APK as ZIP
+        script: |
+          mkdir -p "$CM_BUILD_DIR/dist"
+          cp app/build/outputs/apk/debug/app-debug.apk "$CM_BUILD_DIR/dist/KRASNAL-TV.apk"
+          cd "$CM_BUILD_DIR/dist"
+          zip -j KRASNAL-TV.zip KRASNAL-TV.apk
+    artifacts:
+      - dist/KRASNAL-TV.zip
+      - dist/KRASNAL-TV.apk
