@@ -24,3 +24,11 @@ Otwórz stronę przez serwer HTTP/HTTPS. Bezpośrednie otwarcie pliku `index.htm
 - Kontrola lokalna nie potwierdza, że stream działa, ani że jego publiczna redystrybucja jest dozwolona.
 - Automatyczne pobieranie i indeksowanie kolejnych katalogów wymaga backendu lub źródeł z odpowiednim CORS. Nie należy traktować przypadkowych list M3U jako dowodu praw do retransmisji.
 - Niektóre kanały mogą nie mieć danych EPG albo zgodnego identyfikatora XMLTV.
+
+## Automatyczny raport statusu kanałów
+- Repozytorium → **Actions** → **KRASNAL TV channel status** → **Run workflow** uruchamia pierwszy test ręcznie.
+- Potem raport odświeża się automatycznie co 6 godzin.
+- Wynik trafia do `catalog-status.json`; strona pobiera go po kliknięciu **Sprawdź status kanałów**.
+- Test wykonuje wyłącznie żądanie HTTP HEAD (a przy wybranych odpowiedziach odmownych pojedyncze GET z zakresem 1 bajtu). Nie pobiera całych transmisji.
+- Kanały z grupy `Do weryfikacji` są pomijane i oznaczone jako `NIE TESTOWANO`.
+- ONLINE oznacza tylko odpowiedź serwera HTTP. Nie potwierdza obrazu, dźwięku, płynności, zgodności HLS ani prawa do retransmisji.
