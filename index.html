@@ -48,7 +48,7 @@ function play(c){
  activeUrl=c.url;$('current').textContent=c.name;$('placeholder').style.display='none';setPlayerStatus('ŁĄCZENIE');
  const v=$('video');if(window.hlsPlayer){window.hlsPlayer.destroy();window.hlsPlayer=null}
  v.pause();v.removeAttribute('src');v.load();
- if(window.Hls&&Hls.isSupported()&&/\\.m3u8(?:$|[?#])/i.test(c.url)){
+ if(window.Hls&&Hls.isSupported()&&/\.m3u8(?:$|[?#])/i.test(c.url)){
   const h=new Hls({
    enableWorker:true,lowLatencyMode:false,
    maxBufferLength:35,maxMaxBufferLength:60,maxBufferSize:60*1000*1000,backBufferLength:30,
