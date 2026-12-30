@@ -1,4 +1,5 @@
 name: Build KRASNAL TV Android
+
 on:
   workflow_dispatch:
   push:
@@ -7,31 +8,40 @@ on:
       - "*.gradle.kts"
       - "gradle.properties"
       - ".github/workflows/android-build.yml"
+
 permissions:
   contents: write
+
 jobs:
   build:
+    name: Build installable APK
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: "17"
-      - uses: gradle/actions/setup-gradle@v4
+      - name: Set up Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
       - name: Build debug APK
-        run: gradle assembleDebug
-      - name: Publish beta APK
-        uses: softprops/action-gh-release@v2
+        run: gradle --no-daemon clean assembleDebug
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
         with:
-          tag_name: beta
-          name: KRASNAL TV Beta
-          prerelease: true
-          make_latest: false
-          overwrite_files: true
-          files: app/build/outputs/apk/debug/app-debug.apk
-      - uses: actions/upload-artifact@v4
-        with:
-          name: krasnal-tv-debug-apk
+          name: KRASNAL-TV-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+          retention-days: 30
+      - name: Publish downloadable beta release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: beta-${{ github.run_number }}
+          name: KRASNAL TV Beta ${{ github.run_number }}
+          prerelease: true
+          make_latest: false
+          files: app/build/outputs/apk/debug/app-debug.apk
