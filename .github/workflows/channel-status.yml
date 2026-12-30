@@ -1,0 +1,30 @@
+name: KRASNAL TV channel status
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: channel-status-report
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build status report
+        run: python3 scripts/check_channels.py
+      - name: Commit report
+        run: |
+          if git diff --quiet -- catalog-status.json; then
+            echo "Report unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog-status.json
+          git commit -m "Update channel status report"
+          git push
