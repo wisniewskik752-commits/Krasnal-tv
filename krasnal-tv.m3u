@@ -461,3 +461,21 @@ http://92.114.85.87:8016/play/a007/index.m3u8
 
 #EXTINF:-1 tvg-id="ZoomTV.pl" tvg-name="Zoom TV" group-title="Do weryfikacji",Zoom TV [NIEZWERYFIKOWANY]
 http://92.114.85.87:8001/play/a00y/index.m3u8
+
+# DODATKOWE REGIONALNE ODDZIAŁY TVP3 — OFICJALNY HOST TVP; ODTWARZANIE NIEPRZETESTOWANE
+#EXTINF:-1 tvg-id="TVP3Gdansk.pl@SD" tvg-name="TVP 3 Gdańsk" group-title="Regionalne",TVP 3 Gdańsk [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpgdansk
+#EXTINF:-1 tvg-id="TVP3GorzowWielkopolski.pl@SD" tvg-name="TVP 3 Gorzów Wielkopolski" group-title="Regionalne",TVP 3 Gorzów Wielkopolski [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpgorzow
+#EXTINF:-1 tvg-id="TVP3Katowice.pl@SD" tvg-name="TVP 3 Katowice" group-title="Regionalne",TVP 3 Katowice [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpkatowice
+#EXTINF:-1 tvg-id="TVP3Kielce.pl@SD" tvg-name="TVP 3 Kielce" group-title="Regionalne",TVP 3 Kielce [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpkielce
+#EXTINF:-1 tvg-id="TVP3Krakow.pl@SD" tvg-name="TVP 3 Kraków" group-title="Regionalne",TVP 3 Kraków [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpkrakow
+#EXTINF:-1 tvg-id="TVP3Lodz.pl@SD" tvg-name="TVP 3 Łódź" group-title="Regionalne",TVP 3 Łódź [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvplodz
+#EXTINF:-1 tvg-id="TVP3Lublin.pl@SD" tvg-name="TVP 3 Lublin" group-title="Regionalne",TVP 3 Lublin [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvplublin
+#EXTINF:-1 tvg-id="TVP3Olsztyn.pl@SD" tvg-name="TVP 3 Olsztyn" group-title="Regionalne",TVP 3 Olsztyn [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpolsztyn
