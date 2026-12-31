@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 import datetime as dt
+import gzip
 import re
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-SOURCE = 'https://epg.ovh/pl.xml'
+SOURCES = ['https://epg.ovh/pl.xml', 'https://epg.today/free/centraleurope.xml.gz']
 PLAYLIST = Path('krasnal-tv.m3u')
 OUTPUT = Path('epg.xml')
 
@@ -31,10 +32,26 @@ def playlist_names_and_ids():
     return names, ids
 
 def main():
-    request = urllib.request.Request(SOURCE, headers={'User-Agent': 'KRASNAL-TV-EPG/1.0'})
-    with urllib.request.urlopen(request, timeout=60) as response:
-        raw = response.read()
-    root = ET.fromstring(raw)
+    raw = None
+    errors = []
+    for source in SOURCES:
+        try:
+            request = urllib.request.Request(source, headers={
+                'User-Agent': 'Mozilla/5.0 (compatible; KRASNAL-TV-EPG/1.0)',
+                'Accept': 'application/xml,text/xml,application/gzip,*/*'
+            })
+            with urllib.request.urlopen(request, timeout=90) as response:
+                raw = response.read()
+            if raw[:2] == b'\x1f\x8b':
+                raw = gzip.decompress(raw)
+            root = ET.fromstring(raw)
+            print(f'EPG source selected: {source}')
+            break
+        except Exception as error:
+            errors.append(f'{source}: {error}')
+            raw = None
+    if raw is None:
+        raise RuntimeError('All EPG sources failed: ' + '; '.join(errors))
     names, ids = playlist_names_and_ids()
     matched = set()
     for channel in root.findall('channel'):
