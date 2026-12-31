@@ -485,3 +485,11 @@ https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpolsztyn
 https://stream.tvp.pl/
 #EXTINF:-1 tvg-name="TVP Info - oficjalny YouTube" group-title="Oficjalne platformy",TVP Info (oficjalny live YouTube)
 https://www.youtube.com/@tvpinfo
+
+# OFICJALNE PLATFORMY NADAWCOW - linki otwierane poza odtwarzaczem
+# TVP potwierdza dostęp do kanałów linearnych w TVP VOD; wymagane może być logowanie.
+#EXTINF:-1 tvg-name="TVP VOD - kanały na żywo" group-title="Oficjalne platformy",TVP VOD - kanały TVP na żywo
+https://vod.tvp.pl/live,1
+# TVP3 Gdańsk publikuje transmisje na żywo na swoim oficjalnym kanale YouTube.
+#EXTINF:-1 tvg-name="TVP3 Gdańsk - oficjalne transmisje" group-title="Oficjalne platformy",TVP3 Gdańsk - oficjalny YouTube
+https://www.youtube.com/@tvp3gdansk336
