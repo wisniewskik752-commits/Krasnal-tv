@@ -479,3 +479,9 @@ https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvplodz
 https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvplublin
 #EXTINF:-1 tvg-id="TVP3Olsztyn.pl@SD" tvg-name="TVP 3 Olsztyn" group-title="Regionalne",TVP 3 Olsztyn [NIEZWERYFIKOWANY]
 https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpolsztyn
+
+# OFICJALNE PLATFORMY NADAWCOW - otwierane poza odtwarzaczem
+#EXTINF:-1 tvg-name="TVP Stream - oficjalna platforma" group-title="Oficjalne platformy",TVP Stream (oficjalna platforma)
+https://stream.tvp.pl/
+#EXTINF:-1 tvg-name="TVP Info - oficjalny YouTube" group-title="Oficjalne platformy",TVP Info (oficjalny live YouTube)
+https://www.youtube.com/@tvpinfo
