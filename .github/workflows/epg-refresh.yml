@@ -1,6 +1,11 @@
 name: KRASNAL TV EPG refresh
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/build_epg.py'
+      - 'krasnal-tv.m3u'
+      - '.github/workflows/epg-refresh.yml'
   schedule:
     - cron: '17 */6 * * *'
 permissions:
