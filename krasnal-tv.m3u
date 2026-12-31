@@ -1,4 +1,8 @@
-#EXTM3U url-tvg="https://epg.ovh/pl.xml" x-tvg-url="https://epg.ovh/pl.xml"
+#EXTM3U
+
+# NOWY KANAŁ REGIONALNY
+#EXTINF:-1 tvg-id="dlaCiebietv.pl@SD" tvg-name="dlaCiebie.tv" group-title="Regionalne",dlaCiebie.tv
+https://6034e09794f07.streamlock.net:443/tv/dlaCiebieTv/playlist.m3u8 url-tvg="https://epg.ovh/pl.xml" x-tvg-url="https://epg.ovh/pl.xml"
 # DZIECIĘCE
 #EXTINF:-1 tvg-id="4FunKids.pl" tvg-name="4 Fun Kids" group-title="Polskie i darmowe FAST",4 Fun Kids
 https://stream.4fun.tv:8889/hls/4fk.m3u8
