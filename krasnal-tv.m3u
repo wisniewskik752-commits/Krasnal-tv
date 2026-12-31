@@ -493,3 +493,7 @@ https://vod.tvp.pl/live,1
 # TVP3 Gdańsk publikuje transmisje na żywo na swoim oficjalnym kanale YouTube.
 #EXTINF:-1 tvg-name="TVP3 Gdańsk - oficjalne transmisje" group-title="Oficjalne platformy",TVP3 Gdańsk - oficjalny YouTube
 https://www.youtube.com/@tvp3gdansk336
+# PLAYER — OFICJALNA PLATFORMA TV; część kanałów może wymagać logowania lub pakietu.
+# Oficjalna oferta obejmuje m.in. TVN, TVN7, TTV, Metro, TV Puls, TVP1, TVP2, Polsat, TV4 i regionalne TVP3.
+#EXTINF:-1 tvg-name="Player - kanały na żywo" group-title="Oficjalne platformy",Player - kanały TV na żywo
+https://player.pl/live
