@@ -31,6 +31,21 @@ def playlist_names_and_ids():
             ids.add(match.group(1))
     return names, ids
 
+def parse_xmltv_datetime(value):
+    """Parse XMLTV time with its optional numeric timezone offset."""
+    match = re.fullmatch(r"(\d{14})(?:\s*([+-])(\d{2})(\d{2}))?", (value or "").strip())
+    if not match:
+        raise ValueError(f"Invalid XMLTV timestamp: {value!r}")
+    instant = dt.datetime.strptime(match.group(1), "%Y%m%d%H%M%S")
+    sign, hours, minutes = match.group(2), match.group(3), match.group(4)
+    if sign:
+        offset = (int(hours) * 60 + int(minutes)) * (1 if sign == "+" else -1)
+        instant = instant.replace(tzinfo=dt.timezone(dt.timedelta(minutes=offset)))
+    else:
+        instant = instant.replace(tzinfo=dt.timezone.utc)
+    return instant.astimezone(dt.timezone.utc)
+
+
 def main():
     raw = None
     errors = []
@@ -70,8 +85,8 @@ def main():
         if programme.get('channel') not in matched:
             continue
         try:
-            start_dt = dt.datetime.strptime(programme.get('start', '')[:14], '%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
-            stop_dt = dt.datetime.strptime(programme.get('stop', '')[:14], '%Y%m%d%H%M%S').replace(tzinfo=dt.timezone.utc)
+            start_dt = parse_xmltv_datetime(programme.get('start', ''))
+            stop_dt = parse_xmltv_datetime(programme.get('stop', ''))
         except ValueError:
             continue
         if stop_dt >= now and start_dt <= end:
