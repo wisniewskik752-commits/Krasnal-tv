@@ -497,3 +497,15 @@ https://www.youtube.com/@tvp3gdansk336
 # Oficjalna oferta obejmuje m.in. TVN, TVN7, TTV, Metro, TV Puls, TVP1, TVP2, Polsat, TV4 i regionalne TVP3.
 #EXTINF:-1 tvg-name="Player - kanały na żywo" group-title="Oficjalne platformy",Player - kanały TV na żywo
 https://player.pl/live
+
+# POLSAT BOX GO — oficjalna platforma streamingowa operatora; wybrane kanały wymagają pakietu i logowania.
+#EXTINF:-1 tvg-name="Polsat Box Go - telewizja na żywo" group-title="Oficjalne platformy",Polsat Box Go - kanały TV na żywo
+https://polsatboxgo.pl/
+
+# TV SMART — oficjalna lista kanałów i platforma operatora; dostęp zależy od pakietu.
+#EXTINF:-1 tvg-name="TV Smart - lista kanałów" group-title="Oficjalne platformy",TV Smart - kanały telewizyjne
+https://tvsmart.pl/pl/kanaly
+
+# SWEET.TV — oficjalna lista kanałów TV online; część oferty wymaga subskrypcji.
+#EXTINF:-1 tvg-name="SWEET.TV - telewizja na żywo" group-title="Oficjalne platformy",SWEET.TV - kanały TV na żywo
+https://sweet.tv/pl-pl/tv
