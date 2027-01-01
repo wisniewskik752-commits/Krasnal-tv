@@ -27236,10 +27236,6 @@ Pingwiny niespodziewanie dostają w ramach nagrody zamiast ryb ciasteczka o kszt
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20270101070100 +0100" stop="20270101071600 +0100" channel="TV OKAZJE">
-    <title lang="pl">Hammersmith Hydro Blast</title>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984467.jpg" />
-  </programme>
   <programme start="20270101071600 +0100" stop="20270101072100 +0100" channel="TV OKAZJE">
     <title lang="pl">Biomag Comfort</title>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984467.jpg" />
@@ -55380,6 +55376,13 @@ Urzędnik pojawia się w domu Poyraza, aby zweryfikować prawdziwość jego zwi�
     <category lang="pl">program historyczny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5737182.jpg" />
     <country lang="pl">"Polska"</country>
+  </programme>
+  <programme start="20270102191800 +0100" stop="20270102194800 +0100" channel="TVP 3 Kielce">
+    <title lang="pl">Interwencja</title>
+    <desc lang="pl">Dziennikarze skupiają się na omawianiu problematycznych tematów dotyczących województwa świętokrzyskiego. Podejmują interwencje w miejscach, w których mieszkańcy potrzebują wsparcia.</desc>
+    <date>2024</date>
+    <category lang="pl">program publicystyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6283590.jpg" />
   </programme>
   <programme start="20270101070500 +0100" stop="20270101073000 +0100" channel="TVP 3 Olsztyn">
     <title lang="pl">Polska o poranku</title>
