@@ -1,13 +1,28 @@
 {
-  "name": "KRASNAL TV — Final",
+  "id": "./",
+  "name": "KRASNAL TV",
   "short_name": "KRASNAL TV",
-  "description": "KRASNAL TV: odtwarzacz, EPG i weryfikacja transmisji",
-  "start_url": "./",
+  "description": "KRASNAL TV — aplikacja do odtwarzania legalnie udostępnionych kanałów, z EPG i wyszukiwaniem.",
+  "start_url": "./?launch=pwa",
   "scope": "./",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
   "background_color": "#090d18",
   "theme_color": "#090d18",
+  "categories": [
+    "video",
+    "entertainment"
+  ],
   "icons": [
-    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
   ]
 }
