@@ -258,6 +258,18 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 @media(max-width:650px){.xbox-hero{padding:14px 13px}.xbox-hero .hero-chip{font-size:9px;padding:8px}.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.tools>*{min-width:0;width:100%}.tools input[type=file]{display:none}.now{gap:8px}.channel{min-height:110px}}
 @media(prefers-reduced-motion:reduce){.channel,.xbox-nav a,.xbox-nav a:before{transition:none!important}}
 
+
+/* PLAYER PRO: touch-first controls, fullscreen and DVR-aware seeking */
+.player-controls{transition:opacity .22s ease,transform .22s ease;transform:translateY(0)}
+.player.controls-hidden .player-controls{opacity:0;pointer-events:none;transform:translateY(8px)}
+.player:fullscreen{width:100vw;height:100vh;min-height:100vh;aspect-ratio:auto;border:0;border-radius:0;background:#000}
+.player:fullscreen video{width:100%;height:100%;min-height:100%;object-fit:contain}
+.player:fullscreen .player-controls{padding:54px 22px 18px}
+.player-controls .seek:disabled{opacity:.35;cursor:not-allowed}
+.player-controls .time{min-width:76px;text-align:center}
+.player-controls button:focus-visible,.player-controls select:focus-visible{outline:2px solid #a1ff7b;outline-offset:3px}
+@media(max-width:520px){.player-controls{padding:34px 9px 9px}.player-controls .control-row{align-items:flex-end}.player-controls .control-group{gap:5px}.player-controls .time{font-size:10px;min-width:68px}}
+@media(prefers-reduced-motion:reduce){.player-controls{transition:none}}
 </style>
 </head>
 <body>
@@ -371,5 +383,27 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 <script>
 /* Short cinematic intro on every app launch */
 (()=>{const screen=document.getElementById('introScreen');const skip=document.getElementById('introSkip');if(!screen)return;let closed=false;const close=()=>{if(closed)return;closed=true;screen.classList.add('is-leaving');setTimeout(()=>screen.remove(),650)};skip?.addEventListener('click',close);const reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;window.setTimeout(close,reduce?350:2100);})();
+</script>
+
+<script>
+/* PLAYER PRO interaction layer */
+(()=>{
+ const p=document.querySelector('.player'),v=document.getElementById('video');
+ const controls=document.getElementById('playerControls'),seek=document.getElementById('seek'),time=document.getElementById('playerTime');
+ if(!p||!v||!controls||!seek||!time)return;
+ let hideTimer=0;
+ const fmt=n=>{if(!Number.isFinite(n)||n<0)return '0:00';const h=Math.floor(n/3600),m=Math.floor(n%3600/60),s=Math.floor(n%60);return h?String(h)+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0'):String(m)+':'+String(s).padStart(2,'0')};
+ const liveRange=()=>{try{if(v.seekable&&v.seekable.length){const i=v.seekable.length-1;return {start:v.seekable.start(i),end:v.seekable.end(i)}}}catch(e){}return null};
+ const refresh=()=>{const d=v.duration,t=v.currentTime||0,r=liveRange();if(Number.isFinite(d)&&d>0){seek.disabled=false;seek.value=String(Math.round(Math.max(0,Math.min(1,t/d))*1000));time.textContent=fmt(t)+' / '+fmt(d)}else if(r){seek.disabled=false;seek.value=String(Math.round(Math.max(0,Math.min(1,(t-r.start)/(r.end-r.start||1)))*1000));time.textContent='LIVE • −'+fmt(Math.max(0,r.end-t))}else{seek.disabled=true;seek.value='1000';time.textContent='NA ŻYWO'}};
+ const show=()=>{p.classList.remove('controls-hidden');clearTimeout(hideTimer);if(!v.paused&&!document.fullscreenElement)hideTimer=setTimeout(()=>p.classList.add('controls-hidden'),4200)};
+ const hide=()=>{if(!v.paused)p.classList.add('controls-hidden')};
+ ['pointermove','pointerdown','touchstart','mousemove'].forEach(e=>p.addEventListener(e,show,{passive:true}));
+ p.addEventListener('mouseleave',()=>{if(!v.paused&&!document.fullscreenElement)hide()});
+ ['play','pause','timeupdate','durationchange','progress','loadedmetadata','seeked'].forEach(e=>v.addEventListener(e,()=>{refresh();if(e==='pause')show()}));
+ seek.addEventListener('input',()=>{const x=Number(seek.value)/1000;if(Number.isFinite(v.duration)&&v.duration>0)v.currentTime=x*v.duration;else{const r=liveRange();if(r)v.currentTime=r.start+x*(r.end-r.start)}});
+ document.addEventListener('fullscreenchange',()=>{p.classList.toggle('is-fullscreen',!!document.fullscreenElement);show()});
+ document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;if(!p.contains(document.activeElement)&&document.activeElement!==document.body)return;if(e.code==='Space'){e.preventDefault();document.getElementById('playerPlay').click()}else if(e.key==='ArrowLeft'){e.preventDefault();v.currentTime=Math.max(0,(v.currentTime||0)-10)}else if(e.key==='ArrowRight'){e.preventDefault();v.currentTime=(v.currentTime||0)+10}else if(e.key.toLowerCase()==='m'){v.muted=!v.muted}else if(e.key.toLowerCase()==='f'){document.getElementById('playerFullscreen').click()}});
+ refresh();show();
+})();
 </script>
 </body></html>
