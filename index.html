@@ -402,6 +402,122 @@ html{scroll-behavior:smooth;scroll-padding-top:95px}
   .xbox-nav a{padding:5px 8px;font-size:10px}
 }
 
+
+/* PREVIEW 9 — PREMIUM KRASNAL HUB MENU */
+.xbox-nav{
+  padding:13px;
+  gap:8px;
+  border-radius:23px;
+  background:
+    radial-gradient(ellipse at 12% 0%,#8cff6320,transparent 58%),
+    linear-gradient(155deg,#14291aF5 0%,#09150dF7 72%,#071009F8);
+  border:1px solid #8cff6366;
+  box-shadow:0 22px 60px #0009,inset 0 1px #ffffff18,0 0 32px #65e84b12;
+  overflow:hidden;
+}
+.xbox-nav .nav-label{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  gap:5px;
+  padding:13px 11px 16px 48px;
+  margin:0 0 5px;
+  border-bottom:1px solid #8cff632c;
+  color:#eaffdf;
+  letter-spacing:1.6px;
+  font-size:12px;
+}
+.xbox-nav .nav-label:before{
+  content:"K";
+  position:absolute;left:8px;top:10px;
+  width:30px;height:30px;display:grid;place-items:center;
+  border-radius:10px;color:#07130a;font-size:19px;font-weight:1000;
+  background:linear-gradient(145deg,#c5ff8b,#43d45d);
+  box-shadow:0 0 24px #7cff5570;
+}
+.xbox-nav .nav-label small{font-size:9px;letter-spacing:2.2px;color:#91b99a}
+.xbox-nav a{
+  min-height:49px;
+  position:relative;
+  display:flex;align-items:center;gap:12px;
+  padding:9px 12px;
+  border:1px solid transparent;
+  border-radius:14px;
+  color:#c8d9cb;
+  font-size:13px;font-weight:800;letter-spacing:.2px;
+  transition:background .2s,border-color .2s,transform .2s,box-shadow .2s;
+}
+.xbox-nav a .nav-icon{
+  width:31px;height:31px;flex:0 0 31px;
+  border:1px solid #8cff6325;border-radius:10px;
+  display:grid;place-items:center;
+  color:#aaff85;background:linear-gradient(145deg,#24432a,#13271a);
+  font-size:17px;
+  box-shadow:inset 0 1px #ffffff12;
+}
+.xbox-nav a:after{
+  content:"";position:absolute;right:12px;top:50%;
+  width:6px;height:6px;border-radius:50%;
+  background:#aaff79;box-shadow:0 0 12px #9cff72;
+  opacity:0;transform:translateY(-50%) scale(.5);
+  transition:.2s;
+}
+.xbox-nav a:hover,.xbox-nav a:focus-visible{
+  transform:translateX(3px);
+  color:#fff;background:linear-gradient(100deg,#294b2d,#172d1c);
+  border-color:#8cff6355;
+}
+.xbox-nav a[aria-current="page"]{
+  color:#f2ffed;
+  border-color:#9bff6d99;
+  background:linear-gradient(105deg,#326b36,#1a3b22 70%,#142b19);
+  box-shadow:inset 3px 0 #b8ff85,0 8px 22px #0005,0 0 22px #7cff551c;
+}
+.xbox-nav a[aria-current="page"] .nav-icon{
+  color:#07140a;background:linear-gradient(145deg,#c5ff8b,#55dc63);
+  border-color:#c5ff8b;box-shadow:0 0 18px #7cff5570;
+}
+.xbox-nav a[aria-current="page"]:after{opacity:1;transform:translateY(-50%) scale(1)}
+@media(min-width:1051px){
+  main{grid-template-columns:205px minmax(0,1.55fr) minmax(290px,1fr);gap:17px}
+  .xbox-nav{top:88px;max-height:calc(100vh - 110px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#426b43 transparent}
+}
+@media(max-width:1050px) and (min-width:651px){
+  main{grid-template-columns:170px minmax(0,1fr);gap:13px}
+  .xbox-nav{top:86px;padding:10px}
+  .xbox-nav a{min-height:45px;padding:8px;font-size:12px}
+}
+@media(max-width:650px){
+  .xbox-nav{
+    position:sticky;top:0;z-index:30;
+    display:flex;align-items:center;gap:7px;
+    padding:8px;margin:0 0 2px;
+    border-radius:16px;
+    background:#09150df2;
+    backdrop-filter:blur(18px);
+    box-shadow:0 12px 30px #0008;
+    overflow-x:auto;overscroll-behavior-x:contain;
+    scrollbar-width:none;
+  }
+  .xbox-nav::-webkit-scrollbar{display:none}
+  .xbox-nav .nav-label{
+    display:flex;flex:0 0 auto;
+    min-width:106px;padding:5px 7px 5px 37px;
+    margin:0;border:0;font-size:10px;letter-spacing:1px;
+  }
+  .xbox-nav .nav-label:before{left:3px;top:4px;width:27px;height:27px;border-radius:9px}
+  .xbox-nav .nav-label small{font-size:8px;letter-spacing:1.2px}
+  .xbox-nav a{
+    flex:0 0 auto;min-height:42px;
+    padding:6px 11px 6px 7px;gap:7px;
+    border-radius:12px;font-size:11px;
+  }
+  .xbox-nav a .nav-icon{width:28px;height:28px;flex-basis:28px;font-size:15px}
+  .xbox-nav a:after{right:6px;width:4px;height:4px}
+  .xbox-nav a[aria-current="page"]{box-shadow:inset 0 -2px #b8ff85,0 5px 15px #0005}
+}
+@media(prefers-reduced-motion:reduce){.xbox-nav a,.xbox-nav a:after{transition:none!important}}
+
 </style>
 </head>
 <body>
