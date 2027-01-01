@@ -518,12 +518,82 @@ html{scroll-behavior:smooth;scroll-padding-top:95px}
 }
 @media(prefers-reduced-motion:reduce){.xbox-nav a,.xbox-nav a:after{transition:none!important}}
 
+
+/* PREVIEW 10 — VISUAL OVERHAUL: unified dashboard, responsive layout and player polish */
+:root{--bg:#07100b;--panel:#0d1b12;--panel2:#14291a;--line:#31553a;--txt:#f2fff1;--muted:#a0b9a2;--accent:#a7ff70;--glow:#5ce6a0}
+body{background:radial-gradient(ellipse at 8% -8%,#2c7a3a55,transparent 35%),radial-gradient(ellipse at 95% 16%,#176b5140,transparent 30%),linear-gradient(145deg,#050b07 0%,#09170e 48%,#06100a 100%);background-attachment:fixed}
+header{padding:16px max(16px,calc((100vw - 1480px)/2));background:linear-gradient(100deg,#08150df5,#102417f5 55%,#07140df5);border-bottom:1px solid #78d66b55;box-shadow:0 12px 40px #0008}
+.brand{font-size:clamp(23px,3vw,31px);letter-spacing:2.4px}.brand span{color:#a7ff70;text-shadow:0 0 22px #8cff7777}
+header .sub{font-size:11px;letter-spacing:.25px}
+header #status{padding:8px 11px;border:1px solid #6abf6655;border-radius:999px;background:#102719;color:#c8f7c4}
+header #install{border-radius:999px;padding:11px 16px}
+main{max-width:1480px;grid-template-columns:220px minmax(0,1.55fr) minmax(310px,1fr);gap:18px;margin:20px auto 28px;align-items:start}
+.panel{padding:clamp(14px,1.7vw,22px);border-radius:24px;border:1px solid #56865a77;background:linear-gradient(155deg,#102218f5,#09150df7 80%);box-shadow:0 22px 65px #0007,inset 0 1px #ffffff10;backdrop-filter:blur(16px)}
+.panel h2{font-size:20px;font-weight:900;letter-spacing:-.3px}
+.xbox-hero{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:145px;margin:0 0 17px;padding:23px;border:1px solid #91e66c77;border-radius:21px;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,#91ff6c30,transparent 45%),linear-gradient(115deg,#1c4928,#102b1b 58%,#0b2117);box-shadow:inset 0 1px #ffffff18,0 12px 34px #0005}
+.xbox-hero:after{content:"K";position:absolute;right:9%;top:50%;transform:translateY(-56%) rotate(-9deg);font-size:clamp(90px,14vw,170px);font-weight:1000;color:#c4ffad0c;pointer-events:none}
+.xbox-hero>div{position:relative;z-index:1}.xbox-hero h1{margin:8px 0;font-size:clamp(24px,3.2vw,39px);line-height:1.05;letter-spacing:-1.3px}.xbox-hero p{margin:8px 0 0;color:#c0d8c0;font-size:13px}.hero-kicker{font-size:9px;font-weight:950;letter-spacing:2.1px;color:#b8f79c}.hero-chip{padding:10px 13px;border:1px solid #aaff8b66;border-radius:999px;background:#07170dbb;color:#caffb5;font-size:10px;font-weight:950;letter-spacing:1px;white-space:nowrap}
+.player{border:1px solid #7bcf7a88;border-radius:20px;box-shadow:0 16px 45px #0009,inset 0 0 40px #70ff6410;background:radial-gradient(ellipse at 50% 40%,#183b24,#020603 72%)}
+.player-controls{background:linear-gradient(transparent,#020a05f7 50%);padding:48px 14px 14px}
+.player-controls button{border:1px solid #80ba8466;background:#10251a;color:#f0fff1}
+.player-controls button.main-play{background:linear-gradient(125deg,#c1ff83,#4bdc83);color:#06140a}
+.player-controls .seek{accent-color:#a7ff70}
+.now{border:1px solid #5b966355;border-radius:17px;background:linear-gradient(110deg,#163a22,#0b1c12);padding:14px 16px}
+.now strong{font-size:clamp(16px,2vw,21px)}
+.tag{background:#102e1a;color:#baff9b;border-color:#4f9e58}
+.tools button,.tools select{border-radius:12px}
+.search{border:1px solid #4d7952;background:#07150c;border-radius:14px}
+.search:focus{border-color:#a7ff70;box-shadow:0 0 0 3px #a7ff7028}
+.filters button,.p3-tabs button{border:1px solid #3b6542;background:#102217;color:#d9f1d7}
+.filters button.active,.p3-tabs button.active{background:#24552d;border-color:#a7ff70;color:#efffe7}
+.channel{border:1px solid #3c6743;border-radius:17px;background:linear-gradient(145deg,#193a24,#0b1b11);box-shadow:inset 0 1px #ffffff08}
+.channel:hover{border-color:#a7ff70;box-shadow:0 10px 25px #0007,0 0 0 1px #a7ff7044}
+.channel.active{border-color:#c1ff83;background:linear-gradient(145deg,#235b31,#102b1a);box-shadow:0 0 0 1px #a7ff7088,0 9px 28px #5aff531c}
+.logo{border:1px solid #75b96b55;background:linear-gradient(145deg,#2c6036,#132c1a);color:#d2ffb5}
+.monitorbar,.epgbox{border:1px solid #47734c;border-radius:16px;background:linear-gradient(120deg,#102519,#09160e)}
+.epgitem{border:1px solid #31583a;border-radius:13px;background:#112419}
+.state.online{color:#c4ff9d;border-color:#68b85d}
+.xbox-nav{position:sticky;top:16px;padding:13px;border-radius:22px;border:1px solid #72c46a77;background:linear-gradient(155deg,#142c1bee,#08150df7);box-shadow:0 20px 50px #0008,inset 0 1px #ffffff12}
+.xbox-nav .nav-label{padding:13px 10px 15px 48px;border-bottom:1px solid #8cff6333}
+.xbox-nav .nav-label span{font-size:13px;letter-spacing:2px;color:#e5ffdb}
+.xbox-nav .nav-label small{color:#8eaf91}
+.xbox-nav a{min-height:49px;border:1px solid transparent;border-radius:14px;color:#d8ead8;font-weight:800}
+.xbox-nav a .nav-icon{border:1px solid #8cff6330;background:linear-gradient(145deg,#285333,#112619);color:#baff9b}
+.xbox-nav a[aria-current="page"]{border-color:#9bff7188;background:linear-gradient(105deg,#326b3b,#15331e);box-shadow:inset 3px 0 #c0ff83,0 8px 22px #0005}
+.xbox-nav a[aria-current="page"] .nav-icon{background:linear-gradient(145deg,#c5ff8b,#55dc63);color:#07140a}
+footer{max-width:1480px}
+button{border-radius:12px}
+:focus-visible{outline:2px solid #c0ff83!important;outline-offset:3px}
+@media(max-width:1050px){main{grid-template-columns:180px minmax(0,1fr);gap:13px}.xbox-nav{top:12px}.panel{border-radius:20px}}
+@media(max-width:650px){
+ header{padding:13px 14px;align-items:flex-start}header>div:last-child{width:100%;justify-content:space-between!important}
+ main{display:flex;flex-direction:column;margin:12px auto 22px;padding:0 10px;gap:11px}
+ main>.xbox-nav{order:0}main>#playerPanel{order:1}main>#channelsPanel{order:2}
+ .xbox-nav{position:sticky;top:0;width:100%;display:flex;align-items:center;gap:6px;padding:7px;border-radius:15px;z-index:50}
+ .xbox-nav .nav-label{min-width:82px;padding:4px 5px 4px 34px;margin:0;border:0}
+ .xbox-nav .nav-label:before{left:2px;top:3px;width:25px;height:25px;font-size:16px}
+ .xbox-nav .nav-label span{font-size:9px;letter-spacing:1px}.xbox-nav .nav-label small{font-size:7px;letter-spacing:.8px}
+ .xbox-nav a{flex:0 0 auto;min-height:40px;padding:5px 8px;gap:5px;font-size:10px}
+ .xbox-nav a .nav-icon{width:25px;height:25px;flex-basis:25px;font-size:14px}
+ .panel{width:100%;padding:12px;border-radius:18px}
+ .xbox-hero{min-height:120px;padding:16px;border-radius:17px}.xbox-hero h1{font-size:25px}.xbox-hero p{font-size:11px}.hero-chip{font-size:8px;padding:8px}
+ .player{border-radius:15px}.player-controls{padding:35px 8px 9px}
+ .player-controls .control-row{display:flex;flex-wrap:wrap;gap:7px}.player-controls .control-group{gap:5px;flex-wrap:wrap}
+ .player-controls button{min-width:39px;min-height:41px;padding:6px 8px;font-size:11px}
+ .player-controls button.main-play{min-width:68px}.player-controls .volume{width:52px}
+ .player-controls select{max-width:82px;min-height:38px;font-size:10px}
+ .now{padding:11px 12px}.list{grid-template-columns:repeat(2,minmax(0,1fr));max-height:none}
+ .channel{min-height:106px;padding:10px 37px 10px 10px}
+}
+@media(max-width:360px){.xbox-nav .nav-label{min-width:70px}.xbox-nav a{padding:5px 6px;font-size:9px}.xbox-nav a .nav-icon{width:22px;height:22px;flex-basis:22px}.xbox-hero h1{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.xbox-hero,.channel,.xbox-nav a{transition:none!important}}
+
 </style>
 </head>
 <body>
 <div id="introScreen" role="dialog" aria-label="KRASNAL TV uruchamianie"><div class="intro-content"><div class="intro-emblem"><span>K</span></div><div class="intro-title">KRASNAL <span>TV</span></div><div class="intro-caption">Twoja telewizja. Twój świat.</div><div class="intro-pills"><span>● LIVE TV</span><span>✦ ULTRA PLAYER</span><span>⌂ KRASNAL HUB</span></div><div class="intro-loader"></div><button id="introSkip" type="button">WEJDŹ DO KRASNAL TV　↗</button></div></div>
 
-<header><div><div class="brand">KRASNAL <span>TV</span> <small style="font-size:10px;color:#a99fff;vertical-align:middle;border:1px solid #544b89;border-radius:7px;padding:3px 6px">WERSJA 4</small></div><div class="sub">Automatyczna kontrola • inteligentna weryfikacja • dopracowane odtwarzanie</div></div><div style="display:flex;align-items:center;gap:10px"><button id="install">＋ Zainstaluj aplikację</button><div class="sub" id="status">Łączenie z katalogiem…</div></div></header>
+<header><div><div class="brand">KRASNAL <span>TV</span> <small style="font-size:10px;color:#a99fff;vertical-align:middle;border:1px solid #544b89;border-radius:7px;padding:3px 6px">PREVIEW 10</small></div><div class="sub">Automatyczna kontrola • inteligentna weryfikacja • dopracowane odtwarzanie</div></div><div style="display:flex;align-items:center;gap:10px"><button id="install">＋ Zainstaluj aplikację</button><div class="sub" id="status">Łączenie z katalogiem…</div></div></header>
 <main>
 <nav class="xbox-nav" aria-label="Menu główne"><div class="nav-label"><span>KRASNAL HUB</span><small>MENU GŁÓWNE</small></div><a href="#playerPanel" aria-current="page"><span class="nav-icon">⌂</span>Start</a><a href="#channelsPanel"><span class="nav-icon">▦</span>Kanały</a><a href="#search"><span class="nav-icon">⌕</span>Szukaj</a><a href="#monitorTitle"><span class="nav-icon">◉</span>Kontrola</a><a href="#epgList"><span class="nav-icon">▤</span>Program TV</a></nav>
 <section class="panel" id="playerPanel">
