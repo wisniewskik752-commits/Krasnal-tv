@@ -1,7 +1,7 @@
 {
-  "name": "KRASNAL TV",
+  "name": "KRASNAL TV — Final",
   "short_name": "KRASNAL TV",
-  "description": "Odtwarzacz kanałów z własnej playlisty M3U",
+  "description": "KRASNAL TV: odtwarzacz, EPG i weryfikacja transmisji",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
