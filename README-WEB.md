@@ -13,7 +13,9 @@ Otwórz stronę przez serwer HTTP/HTTPS. Bezpośrednie otwarcie pliku `index.htm
 
 ## Funkcje
 - pobieranie playlisty M3U z repozytorium,
-- wyszukiwanie i filtrowanie kategorii,
+- wyszukiwanie i filtrowanie kategorii oraz dynamiczny katalog polskich kanałów z metadanych IPTV-ORG (również nazwy kanałów premium, jeśli są w katalogu),
+- pozycje katalogowe prowadzą do oficjalnych stron nadawców, a nie do prywatnych adresów płatnych transmisji,
+- bufor HLS w hls.js: cel 60 s, limit maksymalny 120 s, pamięć bufora do 96 MB oraz automatyczne ponawianie i naprawa błędów,
 - odtwarzanie HLS przez hls.js, jeśli źródło pozwala na odtwarzanie w przeglądarce,
 - import lokalnego pliku M3U,
 - lokalna kontrola składni adresów i powtórzonych nazw,
