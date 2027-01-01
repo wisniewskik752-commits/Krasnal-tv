@@ -288,14 +288,47 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{ou
 .player:fullscreen .player-controls{padding:62px 24px 22px}
 @media(max-width:600px){.player-controls{padding:42px 10px 12px;gap:9px}.player-controls .control-row{display:grid;grid-template-columns:1fr;gap:8px}.player-controls .control-group{width:100%;justify-content:space-between;gap:7px}.player-controls .control-group:first-child{justify-content:flex-start}.player-controls button{min-width:46px;min-height:46px;padding:8px 10px}.player-controls .time{margin-left:auto;font-size:11px}.player-controls .volume{width:min(22vw,76px)}.player-controls select{flex:1;max-width:none;min-width:0}.player-controls .live-jump{flex:0 0 auto}}
 @media(max-width:360px){.player-controls .volume{display:block;width:52px}.player-controls .control-group{gap:5px}.player-controls button{min-width:42px;min-height:44px;padding:7px 8px}}
+
+/* KRASNAL TV EXPERIENCE UPDATE */
+#introScreen{background:radial-gradient(ellipse at 50% 42%,#174b24 0%,#0a1c10 42%,#020603 82%)}
+.intro-emblem{border-radius:34px;background:linear-gradient(145deg,#b7ff82,#36c95a);box-shadow:0 0 34px #72ff6866,0 0 110px #38d75b35,inset 0 1px #fff}
+.intro-title span{color:#a7ff7c}
+.intro-caption{letter-spacing:2px}
+.intro-pills{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:20px auto 0}
+.intro-pills span{padding:7px 10px;border:1px solid #78e87855;border-radius:999px;background:#102719bb;color:#c9ffc4;font-size:9px;font-weight:900;letter-spacing:1px}
+#introSkip{padding:13px 22px;background:linear-gradient(110deg,#a8ff75,#38c95b);border:0;color:#061509;font-weight:950;letter-spacing:.5px;box-shadow:0 8px 30px #50df5a35}
+.xbox-nav{backdrop-filter:blur(16px);border-color:#69c95c66}
+.xbox-nav .nav-label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.xbox-nav .nav-label small{font-size:8px;letter-spacing:1px;color:#63866b}
+.xbox-nav a{min-height:48px;border-radius:14px}
+.xbox-nav a .nav-icon{font-size:17px;box-shadow:inset 0 1px #ffffff12}
+.xbox-nav a[aria-current="page"]{background:linear-gradient(105deg,#2c7038,#102619);box-shadow:inset 3px 0 #9cff70,0 0 24px #6bff5020}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+.player{position:relative;overflow:hidden}
+.player.is-buffering:after{content:"ŁADOWANIE TRANSMISJI";position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);padding:13px 17px 13px 42px;border:1px solid #83e77b66;border-radius:999px;background:#06130de8;color:#d9ffd5;font-size:10px;font-weight:900;letter-spacing:1px;box-shadow:0 8px 35px #0009;pointer-events:none}
+.player.is-buffering:before{content:"";position:absolute;z-index:3;left:calc(50% - 72px);top:calc(50% - 10px);width:18px;height:18px;border:2px solid #ffffff35;border-top-color:#a5ff75;border-radius:50%;animation:playerSpin .8s linear infinite;pointer-events:none}
+@keyframes playerSpin{to{transform:rotate(360deg)}}
+.player video{background:#020502}
+.player-controls{backdrop-filter:blur(9px)}
+.player-controls .seek{accent-color:#91ff6c}
+.player-controls button:active{transform:scale(.94);filter:brightness(1.2)}
+@media(max-width:650px){
+ .xbox-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:7px;margin:0 -1px;padding:9px;border-radius:15px;background:#07140df2;box-shadow:0 9px 24px #0008}
+ .xbox-nav .nav-label{display:none}
+ .xbox-nav a{flex:1 0 auto;justify-content:center;gap:6px;min-height:44px;padding:7px 10px;font-size:11px}
+ .xbox-nav a .nav-icon{width:24px;height:24px}
+}
+@media(max-width:390px){.xbox-nav{gap:4px;padding:6px}.xbox-nav a{padding:6px 7px;font-size:10px}.xbox-nav a .nav-icon{width:21px;height:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.player.is-buffering:before{animation:none}}
+
 </style>
 </head>
 <body>
-<div id="introScreen" role="dialog" aria-label="KRASNAL TV uruchamianie"><div class="intro-content"><div class="intro-emblem"><span>K</span></div><div class="intro-title">KRASNAL <span>TV</span></div><div class="intro-caption">Twoja telewizja. Twój świat.</div><div class="intro-loader"></div><button id="introSkip" type="button">Pomiń intro</button></div></div>
+<div id="introScreen" role="dialog" aria-label="KRASNAL TV uruchamianie"><div class="intro-content"><div class="intro-emblem"><span>K</span></div><div class="intro-title">KRASNAL <span>TV</span></div><div class="intro-caption">Twoja telewizja. Twój świat.</div><div class="intro-pills"><span>● LIVE TV</span><span>✦ ULTRA PLAYER</span><span>⌂ KRASNAL HUB</span></div><div class="intro-loader"></div><button id="introSkip" type="button">WEJDŹ DO KRASNAL TV　↗</button></div></div>
 
 <header><div><div class="brand">KRASNAL <span>TV</span> <small style="font-size:10px;color:#a99fff;vertical-align:middle;border:1px solid #544b89;border-radius:7px;padding:3px 6px">WERSJA 4</small></div><div class="sub">Automatyczna kontrola • inteligentna weryfikacja • dopracowane odtwarzanie</div></div><div style="display:flex;align-items:center;gap:10px"><button id="install">＋ Zainstaluj aplikację</button><div class="sub" id="status">Łączenie z katalogiem…</div></div></header>
 <main>
-<nav class="xbox-nav" aria-label="Menu główne"><div class="nav-label">KRASNAL HUB</div><a href="#playerPanel" aria-current="page"><span class="nav-icon">⌂</span>Start</a><a href="#channelsPanel"><span class="nav-icon">▦</span>Kanały</a><a href="#search"><span class="nav-icon">⌕</span>Szukaj</a><a href="#monitorTitle"><span class="nav-icon">◉</span>Kontrola</a><a href="#epgList"><span class="nav-icon">▤</span>Program TV</a></nav>
+<nav class="xbox-nav" aria-label="Menu główne"><div class="nav-label"><span>KRASNAL HUB</span><small>MENU GŁÓWNE</small></div><a href="#playerPanel" aria-current="page"><span class="nav-icon">⌂</span>Start</a><a href="#channelsPanel"><span class="nav-icon">▦</span>Kanały</a><a href="#search"><span class="nav-icon">⌕</span>Szukaj</a><a href="#monitorTitle"><span class="nav-icon">◉</span>Kontrola</a><a href="#epgList"><span class="nav-icon">▤</span>Program TV</a></nav>
 <section class="panel" id="playerPanel">
  <div class="xbox-hero"><div><div class="hero-kicker">KRASNAL ENTERTAINMENT SYSTEM</div><h1>Twoja telewizja. Twój świat.</h1><p>Wybierz kanał i oglądaj w jednym miejscu.</p></div><div class="hero-chip">LIVE TV • HUB</div></div>
  <div class="player"><video id="video" playsinline preload="metadata"></video><div class="placeholder" id="placeholder">Wybierz kanał z listy.<br><small>Odtwarzacz KRASNAL TV</small></div><div class="player-controls" id="playerControls" aria-label="Sterowanie odtwarzaczem"><input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Pozycja odtwarzania"><div class="control-row"><div class="control-group"><button id="playerPlay" class="main-play" aria-label="Odtwórz lub wstrzymaj">▶</button><button id="back10" aria-label="Cofnij 10 sekund">↶ 10</button><button id="forward10" aria-label="Przewiń 10 sekund">10 ↷</button><span class="time" id="playerTime">0:00 / 0:00</span></div><div class="control-group"><button id="mute" aria-label="Wycisz">🔊</button><input class="volume" id="volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Głośność"><select id="playerQuality" aria-label="Jakość"><option value="-1">Auto</option></select><button id="jumpLive" class="live-jump" aria-label="Przejdź do końca transmisji">● LIVE</button><button id="playerFullscreen" aria-label="Pełny ekran">⛶</button></div></div></div></div>
@@ -404,6 +437,20 @@ if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.se
 </script>
 
 <script>
+/* KRASNAL HUB navigation + player buffering state */
+(()=>{
+ const nav=[...document.querySelectorAll('.xbox-nav a')];
+ const targets=nav.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+ const setActive=id=>nav.forEach(a=>{if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ nav.forEach(a=>a.addEventListener('click',()=>{const id=a.getAttribute('href').slice(1);setActive(id)}));
+ if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];if(visible)setActive(visible.target.id)},{rootMargin:'-18% 0px -62% 0px',threshold:[0,.15,.35,.6]});
+  targets.forEach(t=>io.observe(t));
+ }
+ const p=document.querySelector('.player'),v=document.getElementById('video');
+ if(p&&v){['waiting','stalled'].forEach(e=>v.addEventListener(e,()=>p.classList.add('is-buffering')));['playing','canplay','pause','error','emptied'].forEach(e=>v.addEventListener(e,()=>p.classList.remove('is-buffering')))}
+})();
+
 /* PLAYER PRO interaction layer */
 (()=>{
  const p=document.querySelector('.player'),v=document.getElementById('video');
