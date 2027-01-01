@@ -321,7 +321,88 @@ html{scroll-behavior:smooth;scroll-padding-top:95px}
 @media(max-width:390px){.xbox-nav{gap:4px;padding:6px}.xbox-nav a{padding:6px 7px;font-size:10px}.xbox-nav a .nav-icon{width:21px;height:21px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.player.is-buffering:before{animation:none}}
 
-\n/* PLAYER UI REFRESH: clearer touch controls */\n.player-controls{padding:42px 12px 12px;gap:10px;background:linear-gradient(transparent,rgba(2,7,13,.96) 48%)}\n.player-controls .control-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}\n.player-controls .control-group{gap:8px}\n.player-controls button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid rgba(139,190,180,.28);border-radius:14px;background:rgba(17,35,42,.94);color:#effff9;font-size:13px;font-weight:800;box-shadow:0 3px 12px #0005;transition:transform .15s,border-color .15s,background .15s}\n.player-controls button:active{transform:scale(.96)}\n.player-controls button.main-play{min-width:88px;background:linear-gradient(135deg,#83f2c5,#25a978);color:#05251a;border:0}\n.player-controls .btn-icon{font-size:19px;line-height:1}\n.player-controls .btn-label{font-size:11px;letter-spacing:.5px}\n.player-controls .time{font-size:12px;font-weight:750;color:#e5fff4}\n.player-controls .volume{width:clamp(54px,12vw,90px);height:24px;accent-color:#5ce0aa}\n.player-controls select{max-width:118px;min-height:42px;padding:8px 10px;border-radius:12px;border:1px solid rgba(139,190,180,.3);background:#10251f;color:#eafff5;font-weight:800}\n.player-controls .live-jump{background:#a51e37;border-color:#f36b7d;color:white}\n@media(max-width:560px){.player-controls{padding:34px 8px 9px;gap:8px}.player-controls .control-row{justify-content:space-between;gap:8px}.player-controls .control-group{gap:5px}.player-controls button{min-width:40px;min-height:42px;padding:7px 9px;border-radius:12px}.player-controls button.main-play{min-width:74px}.player-controls .time{font-size:10px}.player-controls .volume{width:55px}.player-controls select{max-width:92px;min-height:40px;padding:6px;font-size:10px}}\n</style>
+\n/* PLAYER UI REFRESH: clearer touch controls */\n.player-controls{padding:42px 12px 12px;gap:10px;background:linear-gradient(transparent,rgba(2,7,13,.96) 48%)}\n.player-controls .control-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}\n.player-controls .control-group{gap:8px}\n.player-controls button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:8px 12px;border:1px solid rgba(139,190,180,.28);border-radius:14px;background:rgba(17,35,42,.94);color:#effff9;font-size:13px;font-weight:800;box-shadow:0 3px 12px #0005;transition:transform .15s,border-color .15s,background .15s}\n.player-controls button:active{transform:scale(.96)}\n.player-controls button.main-play{min-width:88px;background:linear-gradient(135deg,#83f2c5,#25a978);color:#05251a;border:0}\n.player-controls .btn-icon{font-size:19px;line-height:1}\n.player-controls .btn-label{font-size:11px;letter-spacing:.5px}\n.player-controls .time{font-size:12px;font-weight:750;color:#e5fff4}\n.player-controls .volume{width:clamp(54px,12vw,90px);height:24px;accent-color:#5ce0aa}\n.player-controls select{max-width:118px;min-height:42px;padding:8px 10px;border-radius:12px;border:1px solid rgba(139,190,180,.3);background:#10251f;color:#eafff5;font-weight:800}\n.player-controls .live-jump{background:#a51e37;border-color:#f36b7d;color:white}\n@media(max-width:560px){.player-controls{padding:34px 8px 9px;gap:8px}.player-controls .control-row{justify-content:space-between;gap:8px}.player-controls .control-group{gap:5px}.player-controls button{min-width:40px;min-height:42px;padding:7px 9px;border-radius:12px}.player-controls button.main-play{min-width:74px}.player-controls .time{font-size:10px}.player-controls .volume{width:55px}.player-controls select{max-width:92px;min-height:40px;padding:6px;font-size:10px}}\n
+/* PREVIEW 8 — premium KRASNAL HUB navigation */
+.xbox-nav{
+  top:88px;gap:8px;padding:13px;
+  background:linear-gradient(155deg,#142b1aee,#09140df5 72%);
+  border:1px solid #6cbd625e;border-radius:22px;
+  box-shadow:0 18px 48px #0009,inset 0 1px #d5ffd31a;
+  overflow:hidden;isolation:isolate
+}
+.xbox-nav:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:105px;background:radial-gradient(ellipse at 18% 0%,#8dff6530,transparent 72%);pointer-events:none}
+.xbox-nav .nav-label{
+  display:flex;flex-direction:column;gap:5px;padding:9px 10px 13px;
+  border-bottom:1px solid #8bcb762e;margin-bottom:3px
+}
+.xbox-nav .nav-label span{font-size:13px;letter-spacing:2px;color:#c9ffc0;font-weight:1000}
+.xbox-nav .nav-label small{font-size:9px;letter-spacing:1.7px;color:#88a88e}
+.xbox-nav a{
+  position:relative;min-height:48px;padding:8px 10px;gap:11px;
+  border:1px solid #ffffff08;border-radius:14px;color:#dcefe0;
+  background:linear-gradient(100deg,#ffffff06,#ffffff00);
+  font-size:13px;letter-spacing:.1px
+}
+.xbox-nav a .nav-icon{
+  width:32px;height:32px;flex:0 0 32px;border-radius:11px;
+  background:linear-gradient(145deg,#24492b,#132a1a);
+  border:1px solid #9bff7a25;color:#b8ff9b;font-size:17px;
+  box-shadow:inset 0 1px #ffffff12
+}
+.xbox-nav a:after{content:"›";margin-left:auto;color:#6e9276;font-size:21px;line-height:1;opacity:.65}
+.xbox-nav a[aria-current="page"]{
+  background:linear-gradient(105deg,#285d31,#183b22 70%,#102719);
+  border-color:#8dff657a;color:#eaffdf;
+  box-shadow:inset 3px 0 #9cff70,0 5px 18px #0004
+}
+.xbox-nav a[aria-current="page"] .nav-icon{
+  color:#07150a;background:linear-gradient(145deg,#c1ff8a,#55d96b);
+  border-color:#d4ffb9;box-shadow:0 0 18px #8cff6570
+}
+.xbox-nav a[aria-current="page"]:after{content:"●";font-size:8px;color:#a8ff83;opacity:1}
+.xbox-nav a:hover{transform:translateX(3px);border-color:#8dff6555}
+.xbox-nav a:focus-visible{outline:2px solid #aaff83;outline-offset:2px}
+@media(min-width:1051px){
+  main{grid-template-columns:205px minmax(0,1.58fr) minmax(300px,1fr);gap:16px}
+  .xbox-nav{max-height:calc(100vh - 112px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#477b4c transparent}
+}
+@media(max-width:1050px) and (min-width:651px){
+  .xbox-nav{padding:10px;border-radius:17px}
+  .xbox-nav a{padding:8px;gap:8px;font-size:12px}
+  .xbox-nav a .nav-icon{width:29px;height:29px;flex-basis:29px}
+}
+@media(max-width:650px){
+  .xbox-nav{
+    position:sticky;top:7px;z-index:30;width:100%;
+    display:flex;align-items:center;gap:7px;padding:8px;
+    border-radius:17px;background:#09170ff2;backdrop-filter:blur(18px);
+    box-shadow:0 10px 28px #0009;border-color:#70c65a66;
+    overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none
+  }
+  .xbox-nav::-webkit-scrollbar{display:none}
+  .xbox-nav .nav-label{
+    flex:0 0 auto;min-width:83px;padding:4px 8px;margin:0;
+    border:0;border-right:1px solid #8bcb7635
+  }
+  .xbox-nav .nav-label span{font-size:10px;letter-spacing:1.2px}
+  .xbox-nav .nav-label small{font-size:8px;letter-spacing:1px}
+  .xbox-nav a{
+    flex:0 0 auto;min-height:43px;min-width:44px;
+    justify-content:center;padding:6px 11px;gap:7px;
+    border-radius:13px;font-size:11px;white-space:nowrap
+  }
+  .xbox-nav a .nav-icon{width:29px;height:29px;flex-basis:29px;font-size:15px}
+  .xbox-nav a:after{display:none}
+  .xbox-nav a[aria-current="page"]{box-shadow:inset 0 -3px #a5ff78,0 3px 13px #0004}
+  main{gap:11px}
+}
+@media(max-width:360px){
+  .xbox-nav{gap:5px;padding:6px}
+  .xbox-nav .nav-label{min-width:70px;padding:3px 6px}
+  .xbox-nav a{padding:5px 8px;font-size:10px}
+}
+
+</style>
 </head>
 <body>
 <div id="introScreen" role="dialog" aria-label="KRASNAL TV uruchamianie"><div class="intro-content"><div class="intro-emblem"><span>K</span></div><div class="intro-title">KRASNAL <span>TV</span></div><div class="intro-caption">Twoja telewizja. Twój świat.</div><div class="intro-pills"><span>● LIVE TV</span><span>✦ ULTRA PLAYER</span><span>⌂ KRASNAL HUB</span></div><div class="intro-loader"></div><button id="introSkip" type="button">WEJDŹ DO KRASNAL TV　↗</button></div></div>
