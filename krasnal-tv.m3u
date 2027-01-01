@@ -523,3 +523,7 @@ https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpbydgoszcz
 # Oficjalny host TVP HbbTV; bezpośredni endpoint regionalny. Odtwarzanie nieprzetestowane.
 #EXTINF:-1 tvg-id="TVP3Warszawa.pl@SD" tvg-name="TVP 3 Warszawa" group-title="Regionalne",TVP 3 Warszawa [NIEZWERYFIKOWANY]
 https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpwarszawa
+
+# TVP INFO — bezpośredni endpoint na oficjalnym hoście TVP HbbTV; katalog streamów zgłasza go jako działający. Nie wykonano niezależnego testu odtwarzania.
+#EXTINF:-1 tvg-id="TVPInfo.pl@SD" tvg-name="TVP Info" group-title="Informacyjne",TVP Info [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpinfo
