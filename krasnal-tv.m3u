@@ -509,3 +509,17 @@ https://tvsmart.pl/pl/kanaly
 # SWEET.TV — oficjalna lista kanałów TV online; część oferty wymaga subskrypcji.
 #EXTINF:-1 tvg-name="SWEET.TV - telewizja na żywo" group-title="Oficjalne platformy",SWEET.TV - kanały TV na żywo
 https://sweet.tv/pl-pl/tv
+
+# BEZPOŚREDNIE STREAMY — źródła publiczne nadawców; odtwarzanie nieprzetestowane
+# Bezpośredni stream z domeny stream.4fun.tv; nadawca potwierdza bezpłatną transmisję na żywo na 4fun.tv. Odtwarzanie w KRASNAL TV nieprzetestowane.
+#EXTINF:-1 tvg-id="4FUNTV.pl@SD" tvg-name="4FUN.TV" group-title="Muzyczne",4FUN.TV [NIEZWERYFIKOWANY]
+http://stream.4fun.tv:8888/hls/4f_high/index.m3u8
+# Oficjalny host TVP HbbTV; bezpośredni endpoint regionalny. Odtwarzanie nieprzetestowane.
+#EXTINF:-1 tvg-id="TVP3Bialystok.pl@SD" tvg-name="TVP 3 Białystok" group-title="Regionalne",TVP 3 Białystok [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpbialystok
+# Oficjalny host TVP HbbTV; bezpośredni endpoint regionalny. Odtwarzanie nieprzetestowane.
+#EXTINF:-1 tvg-id="TVP3Bydgoszcz.pl@SD" tvg-name="TVP 3 Bydgoszcz" group-title="Regionalne",TVP 3 Bydgoszcz [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpbydgoszcz
+# Oficjalny host TVP HbbTV; bezpośredni endpoint regionalny. Odtwarzanie nieprzetestowane.
+#EXTINF:-1 tvg-id="TVP3Warszawa.pl@SD" tvg-name="TVP 3 Warszawa" group-title="Regionalne",TVP 3 Warszawa [NIEZWERYFIKOWANY]
+https://hbbtvlive.v3.tvp.pl/hbbtvlive/livestream.php?app_id=tvpwarszawa
