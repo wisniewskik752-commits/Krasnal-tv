@@ -1,4 +1,4 @@
-# KRASNAL TV FINAL
+# KRASNAL TV — aplikacja PWA
 
 Lekka aplikacja webowa/PWA do odtwarzania legalnie udostępnionych źródeł M3U. Działa w przeglądarce na telefonie i komputerze.
 
@@ -35,3 +35,12 @@ Można ją zainstalować z menu przeglądarki, jeśli przeglądarka udostępnia 
 ## PWA i pamięć podręczna
 
 Service worker buforuje podstawowe pliki aplikacji. Playlisty i EPG są pobierane z sieci, aby nie utrwalać starych danych transmisji.
+
+
+## Instalacja na Androidzie
+
+1. Otwórz adres produkcyjny w Chrome.
+2. Naciśnij przycisk „Zainstaluj aplikację” w nagłówku albo menu Chrome (⋮) → „Zainstaluj aplikację”.
+3. Potwierdź instalację. KRASNAL TV uruchomi się z ikoną i w trybie standalone, bez zwykłego paska adresu.
+
+To aplikacja PWA instalowana przez przeglądarkę, a nie osobny pakiet APK. Do instalacji wymagany jest HTTPS i zgodna przeglądarka.
