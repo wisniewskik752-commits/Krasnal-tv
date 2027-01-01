@@ -147,6 +147,45 @@ footer{padding-top:12px;line-height:1.6}
 @keyframes introLoad{0%{transform:translateX(-110%)}100%{transform:translateX(260%)}}
 @media(prefers-reduced-motion:reduce){#introScreen:before,#introScreen:after,.intro-content,.intro-emblem,.intro-loader:after{animation:none!important}#introScreen{transition:none}}
 
+
+/* XBOX INSPIRED GREEN EDITION */
+:root{--bg:#050a08;--panel:#0d1712;--panel2:#14251b;--line:#294735;--txt:#f0fff4;--muted:#9bb5a2;--accent:#7cff5b;--glow:#b5ff72}
+body{background:radial-gradient(ellipse at 12% 0%,#1d6b2b55,transparent 34%),radial-gradient(ellipse at 92% 18%,#36a85235,transparent 32%),linear-gradient(145deg,#030806,#07130b 52%,#040a06);background-attachment:fixed}
+body:before,body:after{content:"";position:fixed;z-index:0;pointer-events:none;border-radius:50%;filter:blur(2px);opacity:.28}
+body:before{width:230px;height:230px;left:-95px;top:24vh;border:1px solid #82ff6955;box-shadow:0 0 70px #47ff5530,inset 0 0 55px #47ff5520;animation:greenFloatA 17s ease-in-out infinite alternate}
+body:after{width:170px;height:170px;right:-65px;top:62vh;border:1px solid #aaff7a55;box-shadow:0 0 65px #47ff5530,inset 0 0 45px #47ff5520;animation:greenFloatB 13s ease-in-out infinite alternate}
+@keyframes greenFloatA{to{transform:translate(45px,-35px) rotate(35deg) scale(1.16)}}
+@keyframes greenFloatB{to{transform:translate(-35px,-55px) rotate(-28deg) scale(.86)}}
+header,main,footer{position:relative;z-index:1}
+header{background:linear-gradient(100deg,#07130df5,#102417f2 58%,#07140df5);border-bottom-color:#5acb5c55;box-shadow:0 12px 38px #0008}
+.brand span{color:#8dff65;text-shadow:0 0 20px #68ff6b99}
+.brand small{background:linear-gradient(120deg,#1d7b32,#63c943)!important;border-color:#9bff7a99!important;color:#07130b!important}
+header #install,button.primary,.player-controls button.main-play{background:linear-gradient(120deg,#9cff62,#39c95b);color:#06140a;box-shadow:0 5px 22px #55ef6238}
+.panel{background:linear-gradient(155deg,#102117f5,#09130df7);border-color:#5d956055;box-shadow:0 22px 65px #0008,inset 0 1px #ffffff0b}
+.panel h2{color:#efffed}
+.player{border-color:#5c9d6a77;background:radial-gradient(ellipse at 50% 40%,#183b24,#020603 72%)}
+.player-controls button{border-color:#6fa47a66;background:#0d2115ef}
+.now{background:linear-gradient(110deg,#15351f,#0b1c12);border-color:#5a9c5e66}
+.tag{color:#a7ff82;background:#102d18;border-color:#4c9f4f}
+.search{border-color:#46784b;background:#07140b}
+.search:focus{border-color:#8dff65;box-shadow:0 0 0 3px #8dff6528}
+.filters button,.p3-tabs button{background:#102117;border-color:#345d3a}
+.filters button.active,.p3-tabs button.active{background:#1b4726;border-color:#8dff65;color:#c7ffb2}
+.channel{background:linear-gradient(145deg,#183322,#0b1b11);border-color:#315b3b}
+.channel:hover{border-color:#8dff65;box-shadow:0 9px 24px #0006,0 0 0 1px #8dff6566}
+.channel.active{border-color:#aaff7a;background:linear-gradient(145deg,#1d572d,#102718);box-shadow:0 0 0 1px #8dff6588,0 8px 26px #48ff5b1c}
+.logo{background:linear-gradient(145deg,#285a35,#132b1b);color:#baff9b}
+.monitorbar,.epgbox{background:linear-gradient(120deg,#102117,#09160d);border-color:#365f3e}
+.epgitem{background:#112318;border-color:#2e5737}
+.state.online{color:#aaff8a;border-color:#4b9e53}
+#introScreen{background:radial-gradient(ellipse at 50% 43%,#1b5429 0%,#0b2112 37%,#030805 80%)}
+#introScreen:before,#introScreen:after{border-color:#8dff6544;box-shadow:0 0 70px #62ff5518,inset 0 0 70px #62ff5512}
+.intro-emblem{background:linear-gradient(145deg,#b2ff70,#28c653);box-shadow:0 0 28px #68ff5d88,0 0 85px #48df5a44}
+.intro-title span{color:#9cff6b}
+.intro-loader:after{background:linear-gradient(90deg,#b2ff70,#28c653)}
+@media(max-width:520px){body:before{width:150px;height:150px;left:-90px}body:after{width:120px;height:120px;right:-75px}}
+@media(prefers-reduced-motion:reduce){body:before,body:after{animation:none!important}}
+
 </style>
 </head>
 <body>
