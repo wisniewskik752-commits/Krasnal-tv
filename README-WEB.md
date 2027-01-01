@@ -1,36 +1,37 @@
-# KRASNAL TV WEB
+# KRASNAL TV FINAL
 
-Lekki odtwarzacz webowy korzystający z publicznej playlisty M3U projektu KRASNAL TV.
+Lekka aplikacja webowa/PWA do odtwarzania legalnie udostępnionych źródeł M3U. Działa w przeglądarce na telefonie i komputerze.
 
-## Uruchomienie lokalne
-Otwórz stronę przez serwer HTTP/HTTPS. Bezpośrednie otwarcie pliku `index.html` może ograniczać pobieranie playlisty i instalację PWA.
+## Funkcje wydania FINAL
 
-## Publikacja przez GitHub Pages
-1. Otwórz repozytorium **Settings → Pages**.
-2. W sekcji **Build and deployment** wybierz **Deploy from a branch**.
-3. Wybierz branch **main** i folder **/(root)**, następnie **Save**.
-4. Po zakończeniu publikacji strona będzie dostępna pod adresem GitHub Pages repozytorium.
+- responsywny interfejs na telefon i komputer,
+- wyszukiwanie nazw kanałów z obsługą polskich znaków i rankingiem wyników,
+- podczas wyszukiwania wyświetlane są wyłącznie transmisje, które przejdą test odtwarzania w bieżącej sesji,
+- testowanie do 12 pasujących źródeł, z limitem trzech testów jednocześnie,
+- osobna zakładka „Działające”, ulubione i historia,
+- odtwarzanie HLS przez hls.js z ponawianiem błędów i naprawą problemów mediów,
+- profile buforowania: oszczędny, stabilny i większy,
+- wybór jakości HLS, gdy źródło udostępnia warianty,
+- pełny ekran, Picture-in-Picture (jeśli przeglądarka i źródło obsługują),
+- import własnej playlisty M3U,
+- przewodnik EPG XMLTV,
+- instalacja jako PWA i podstawowa obsługa pamięci podręcznej,
+- sterowanie klawiaturą: spacja odtwarzanie/pauza, F pełny ekran, strzałki przewijanie.
 
-## Funkcje
-- pobieranie playlisty M3U z repozytorium,
-- wyszukiwanie i filtrowanie kategorii oraz dynamiczny katalog polskich kanałów z metadanych IPTV-ORG (również nazwy kanałów premium, jeśli są w katalogu),
-- pozycje katalogowe prowadzą do oficjalnych stron nadawców, a nie do prywatnych adresów płatnych transmisji,
-- bufor HLS w hls.js: cel 60 s, limit maksymalny 120 s, pamięć bufora do 96 MB oraz automatyczne ponawianie i naprawa błędów,
-- odtwarzanie HLS przez hls.js, jeśli źródło pozwala na odtwarzanie w przeglądarce,
-- import lokalnego pliku M3U,
-- lokalna kontrola składni adresów i powtórzonych nazw,
-- manifest i service worker dla instalacji jako PWA.
+## Uruchomienie
 
-## Ograniczenia
-- Przeglądarka może zablokować źródło przez CORS, DRM, geoblokadę lub wymagane nagłówki.
-- Kontrola lokalna nie potwierdza, że stream działa, ani że jego publiczna redystrybucja jest dozwolona.
-- Automatyczne pobieranie i indeksowanie kolejnych katalogów wymaga backendu lub źródeł z odpowiednim CORS. Nie należy traktować przypadkowych list M3U jako dowodu praw do retransmisji.
-- Niektóre kanały mogą nie mieć danych EPG albo zgodnego identyfikatora XMLTV.
+Aplikacja produkcyjna: https://krasnal-tv.vercel.app
 
-## Automatyczny raport statusu kanałów
-- Repozytorium → **Actions** → **KRASNAL TV channel status** → **Run workflow** uruchamia pierwszy test ręcznie.
-- Potem raport odświeża się automatycznie co 6 godzin.
-- Wynik trafia do `catalog-status.json`; strona pobiera go po kliknięciu **Sprawdź status kanałów**.
-- Test wykonuje wyłącznie żądanie HTTP HEAD (a przy wybranych odpowiedziach odmownych pojedyncze GET z zakresem 1 bajtu). Nie pobiera całych transmisji.
-- Kanały z grupy `Do weryfikacji` są pomijane i oznaczone jako `NIE TESTOWANO`.
-- ONLINE oznacza tylko odpowiedź serwera HTTP. Nie potwierdza obrazu, dźwięku, płynności, zgodności HLS ani prawa do retransmisji.
+Można ją zainstalować z menu przeglądarki, jeśli przeglądarka udostępnia opcję instalacji aplikacji.
+
+## Ważne ograniczenia
+
+- Test działa po stronie przeglądarki. CORS, DRM, geoblokada, wymagane nagłówki lub ograniczenia autoplay mogą spowodować negatywny wynik mimo dostępności serwera.
+- Status „działa” oznacza, że przeglądarka zdołała rozpocząć odtwarzanie podczas testu. Nie gwarantuje ciągłej dostępności.
+- Bufor jest limitem docelowym, a nie gwarancją czasu bez przerw. Duży bufor zwiększa zużycie pamięci i może nie pomóc przy słabym źródle.
+- Katalog IPTV-ORG dostarcza metadane kanałów, nie gwarantuje adresów transmisji. Pozycje bez streamu mogą prowadzić do oficjalnych stron nadawców.
+- Nie dodawaj źródeł bez uprawnień. Aplikacja nie omija DRM, płatnych dostępów ani zabezpieczeń platform.
+
+## PWA i pamięć podręczna
+
+Service worker buforuje podstawowe pliki aplikacji. Playlisty i EPG są pobierane z sieci, aby nie utrwalać starych danych transmisji.
