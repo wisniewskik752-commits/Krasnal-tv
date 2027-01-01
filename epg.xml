@@ -7834,31 +7834,6 @@ Rzędzian, Wołodyjowski i Zagłoba przybywają do Czarciego Jaru. Na miejscu za
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101065000 +0100" stop="20270101072000 +0100" channel="Super Polsat">
-    <title lang="pl">Cobra Kai</title>
-    <sub-title lang="pl">Lull</sub-title>
-    <desc lang="pl">Minęło trzydzieści lat od ostatecznej walki Daniela LaRusso (Ralph Macchio) i Johnny'ego Lawrence'a (William Zabka) na Mistrzostwach Karate. Johnny prześladowany jest przez wizje zmarnowanego życia. Mężczyzna odsunął się od swojej rodziny i często upija się w samotności. Pewnego dnia ratuje dręczonego przez rówieśników Miguela (Xolo Mariduena). Ta sytuacja zainspirowała go do ponownego otwarcia dojo Cobra Kai. Jednak jego droga życiowa znowu krzyżuje się z tą Daniela. Były podopieczny Miyagiego został biznesmenem, który odnosi sukcesy. Jest również szczęśliwie żonaty z Amandą (Courtney Henggeler), z którą ma dwójkę dzieci. Brakuje mu jednak równowagi po śmierci swojego mistrza.</desc>
-    <credits>
-      <actor>Amanda LaRusso - Courtney Henggeler</actor>
-      <actor>Samantha LaRusso - Mary Mouser</actor>
-      <actor>Robby Keene - Tanner Buchanan</actor>
-      <actor>Daniel LaRusso - Ralph Macchio</actor>
-      <actor>Miguel Diaz - Xolo Mariduena</actor>
-      <actor>Johnny Lawrence - William Zabka</actor>
-      <actor>Eli 'Hawk' Moskowitz - Jacob Bertrand</actor>
-      <actor>Demetri - Gianni Decenzo</actor>
-      <actor>John Kreese - Martin Kove</actor>
-      <actor>Carmen - Vanessa Rubio</actor>
-    </credits>
-    <date>2018</date>
-    <category lang="pl">serial przygodowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6250437.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S1E17</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20270101072000 +0100" stop="20270101080000 +0100" channel="Super Polsat">
     <title lang="pl">Cobra Kai</title>
     <sub-title lang="pl">Glory of Love</sub-title>
@@ -9749,6 +9724,28 @@ We Wrocławiu działa seryjny porywacz i zabójca dzieci, przez media nazwany Or
       <value>7</value>
     </rating>
   </programme>
+  <programme start="20270102192000 +0100" stop="20270102200000 +0100" channel="NOWA TV">
+    <title lang="pl">Miodowe lata</title>
+    <sub-title lang="pl">Kanalersi</sub-title>
+    <desc lang="pl">Losy dwóch zaprzyjaźnionych małżeństw mieszkających na warszawskiej Woli. Motorniczy tramwaju Karol Krawczyk i pracujący w miejskiej kanalizacji Tadeusz Norek mimo kłopotów ciągle są optymistami.</desc>
+    <credits>
+      <director>Maciej Wojtyszko</director>
+      <actor>Alina Krawczyk - Agnieszka Pilaszewska</actor>
+      <actor>Tadzio Norek - Artur Barciś</actor>
+      <actor>Karol Krawczyk - Cezary Żak</actor>
+      <actor>Danuta Norek - Dorota Chotecka</actor>
+      <actor>Janek - Jacek Braciak</actor>
+      <actor>prezes Marczak - Janusz Zakrzeński</actor>
+    </credits>
+    <date>1998</date>
+    <category lang="pl">serial komediowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa118664.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E80</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme>
   <programme start="20270101065500 +0100" stop="20270101075000 +0100" channel="ZOOM TV">
     <title lang="pl">MacGyver 5</title>
     <sub-title lang="pl">Legenda o świętej róży, część 2</sub-title>
@@ -11319,15 +11316,6 @@ Rok 1918. Do małego garnizonu armii na węgierskiej prowincji przybywa nowy zas
     <rating>
       <value>0</value>
     </rating>
-  </programme>
-  <programme start="20270101065500 +0100" stop="20270101072000 +0100" channel="Polonia 1">
-    <title lang="pl">Straż graniczna 5</title>
-    <desc lang="pl">Piąta seria programu ukazującego pracę funkcjonariuszy kilku służb pilnujących bezpieczeństwa na australijskiej granicy.</desc>
-    <date>2007</date>
-    <category lang="pl">serial dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa1615108.jpg" />
-    <country lang="pl">"Australia"</country>
-    <episode-num system="onscreen">S5E5</episode-num>
   </programme>
   <programme start="20270101072000 +0100" stop="20270101074500 +0100" channel="Polonia 1">
     <title lang="pl">Straż graniczna</title>
@@ -16297,6 +16285,32 @@ W scenie retrospekcji agenci CIA dowodzeni przez Maxwella obserują Nolana i She
       <value>7/10</value>
     </star-rating>
   </programme>
+  <programme start="20270102192000 +0100" stop="20270102201000 +0100" channel="AXN Black">
+    <title lang="pl">Rekrut 2</title>
+    <desc lang="pl">Czterdziestoletni John Nolan (Nathan Fillion) niedawno rozpoczął swoją karierę stróża prawa w Los Angeles. Nie jest mu łatwo odnaleźć się wśród młodszych kolegów z kalifornijskiej policji.</desc>
+    <credits>
+      <director>Rob Bowman</director>
+      <actor>John Nolan - Nathan Fillion</actor>
+      <actor>Angela Lopez - Alyssa Diaz</actor>
+      <actor>Sergeant Wade Grey - Richard T. Jones</actor>
+      <actor>Jackson West - Titus Makin Jr.</actor>
+      <actor>Lucy Chen - Melissa O'Neil</actor>
+      <actor>Tim Bradford - Eric Winter</actor>
+      <actor>Talia Bishop - Afton Williamson</actor>
+      <actor>Captain Zoe Andersen - Mercedes Mason</actor>
+    </credits>
+    <date>2019</date>
+    <category lang="pl">serial kryminalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4107770.jpg" />
+    <country lang="pl">"USA"</country>
+    <episode-num system="onscreen">S2E2</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>7/10</value>
+    </star-rating>
+  </programme>
   <programme start="20270101071500 +0100" stop="20270101080500 +0100" channel="AXN White">
     <title lang="pl">Downton Abbey 4</title>
     <desc lang="pl">Edith nie może pogodzić się z decyzją o zostawieniu dziecka za granicą. Postanawia je sprowadzić do Anglii i oddać na wychowanie dzierżawcy Granthamów. Przez nieostrożność Rose książę Walii, Edward, wpada w tarapaty. Sampson wykrada jego list skierowany do ukochanej, Fredy Dudley Ward. Robert i jego najbliżsi podejmują ryzykowną grę, by zapobiec skandalowi. Tymczasem Harold jest pod wrażeniem dań, które są mu serwowane w posiadłości Granthamów. Poleca swojemu służącemu, Ethanowi, by znalazł mu angielskiego kucharza, który zdecyduje się wyjechać z nim do Stanów Zjednoczonych.</desc>
@@ -21139,33 +21153,6 @@ W jednej z podwarszawskich miejscowości tuż nad ranem znaleziono młodą kobie
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101060000 +0100" stop="20270101072000 +0100" channel="ROMANCE TV">
-    <title lang="pl">Czarodziejski flet</title>
-    <desc lang="pl">Strażnik amuletu Siedmiokrotnego Kręgu Słonecznego, Sarastro, uprowadza Paminę, która jest córką Królowej Nocy. Monarchini zleca oszustowi Taminowi i opiekunowi ptaków Papagenowi uratować księżniczkę.</desc>
-    <credits>
-      <director>Marvin Litwak</director>
-      <actor>Papageno - Dimitri Abold</actor>
-      <actor>Pamina - Harriet Herbig-Matten</actor>
-      <actor>Königin der Nacht - Jessica Schwarz</actor>
-      <actor>Monostatos - Michael Kessler</actor>
-      <actor>Tamino - Ilyes Moutaoukkil</actor>
-      <actor>Papagena - Carlotta Truman</actor>
-      <actor>Sarastro - Waldemar Kobus</actor>
-      <actor>Wirt Leto - Patrick Joswig</actor>
-      <actor>Dame Sirus - Karmela Shako</actor>
-      <actor>Dame 2 - Karina Syndicus</actor>
-    </credits>
-    <date>2023</date>
-    <category lang="pl">baśń filmowa</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6113153.jpg" />
-    <country lang="pl">"Niemcy"</country>
-    <rating>
-      <value>7</value>
-    </rating>
-    <star-rating>
-      <value>5/10</value>
-    </star-rating>
-  </programme>
   <programme start="20270101072000 +0100" stop="20270101084000 +0100" channel="ROMANCE TV">
     <title lang="pl">Sprzedana księżniczka</title>
     <desc lang="pl">Melisa (Judith Neumann) marzy o tym, by pójść w ślady swojego dziadka i pracować w kopalni. W tym celu przebiera się za młodego mężczyznę i przedstawia wszystkim jako Mathis. Szukając zatrudnienia na terenie niewielkiego księstwa, wplątuje się w niebezpieczną grę. Książę Ingolf (Pasquale Aleardi) zamierza abdykować i przekazać tron prawowitej spadkobierczyni, córce Sophii (Kristin Alia Hunold). Wujek przyszłej władczyni, nikczemny brat bliźniak jej ojca, Rudolf (w tej roli ponownie Pasquale Aleardi), postanawia do tego nie dopuścić. Namawia jej brata Bertholda (Langston Uibel), aby to on jako mężczyzna skorzystał z rzekomo przysługującego mu prawa i przejął tron. Pod wpływem tego intryganta krewny Sophii planuje ją porwać i sprzedać do odległej krainy. Jego plany krzyżuje Melisa alias Mathis.</desc>
@@ -24854,6 +24841,19 @@ Wiele starożytnych konstrukcji odpowiada konstelacjom nocnego nieba i w większ
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6833771.jpg" />
     <country lang="pl">"Kanada"</country>
     <episode-num system="onscreen">S2E3</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270102192000 +0100" stop="20270102201000 +0100" channel="POLSAT Viasat Explore">
+    <title lang="pl">Złoto Jukonu 2</title>
+    <sub-title lang="pl">Co Cię nie zabije.</sub-title>
+    <desc lang="pl">Poszukiwacze złota nad rzeką Klondike w Jukonie ryzykują życie, aby wydobyć szlachetny kruszec. Oprócz często występujących trudnych warunków atmosferycznych, dodatkową przeszkodą są psujące się maszyny. Oczywiście nie brakuje również niezwykle zaciętej rywalizacji między górnikami. "Gorączka złota" nad rzeką Klondike w Jukonie w Kanadzie rozpoczęła się w 1896 roku. Pomimo postępu technologicznego życie górników nie zmieniło się znacznie od tego czasu. Cenny kruszec na światowych rynkach stoi na rekordowym poziomie, co sprawia, że poszukiwacze nie baczą na niebezpieczeństwo, marząc o zdobyciu prawdziwej fortuny.</desc>
+    <date>2014</date>
+    <category lang="pl">serial dokumentalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6833771.jpg" />
+    <country lang="pl">"Kanada"</country>
+    <episode-num system="onscreen">S2E4</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -35768,22 +35768,6 @@ W Danville trwa festiwal Doo Wop Hop i pokaz samochodów z lat 70. Uczestniczą 
     </rating>
     <star-rating>
       <value>7/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20270101071000 +0100" stop="20270101072000 +0100" channel="Disney Junior">
-    <title lang="pl">Blue 2</title>
-    <sub-title lang="pl">Cicha zabawa</sub-title>
-    <desc lang="pl">Dalsze przygody Blue, sześcioletniej suczki rasy blue heeler, która uwielbia, gdy jej rodzinna codzienność jest przepełniona niezwykłymi wydarzeniami. Kreatywna zabawa rozwija jej wyobraźnię.</desc>
-    <date>2020</date>
-    <category lang="pl">serial animowany</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4383287.jpg" />
-    <country lang="pl">"Australia","Wielka Brytania"</country>
-    <episode-num system="onscreen">S2E87</episode-num>
-    <rating>
-      <value>0</value>
-    </rating>
-    <star-rating>
-      <value>6/10</value>
     </star-rating>
   </programme>
   <programme start="20270101072000 +0100" stop="20270101073000 +0100" channel="Disney Junior">
@@ -46911,6 +46895,19 @@ Fretka namawia braci, by pomogli jej sprawdzić, dlaczego ich wynalazki znikają
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3087470.jpg" />
     <country lang="pl">"Francja"</country>
     <episode-num system="onscreen">E8</episode-num>
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme>
+  <programme start="20270102192000 +0100" stop="20270102193000 +0100" channel="TVP ABC">
+    <title lang="pl">Tyciaki</title>
+    <sub-title lang="pl">Obrońcy placu</sub-title>
+    <desc lang="pl">Filmy i seriale dla najmłodszych widzów. Ulubieni bohaterowie dzieci zabiorą je w magiczny świat marzeń i fantazji.</desc>
+    <date>2025</date>
+    <category lang="pl">serial animowany</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa6830153.jpg" />
+    <country lang="pl">"Francja"</country>
+    <episode-num system="onscreen">S1E5</episode-num>
     <rating>
       <value>0</value>
     </rating>
@@ -59531,6 +59528,15 @@ Urzędnik pojawia się w domu Poyraza, aby zweryfikować prawdziwość jego zwi�
       <value>12</value>
     </rating>
   </programme>
+  <programme start="20270102192000 +0100" stop="20270102200000 +0100" channel="DLACIEBIE TV">
+    <title lang="pl">Rozmowa Dnia w Radio Piekary</title>
+    <desc lang="pl">Dziennikarze Radia Piekary rozmawiają z politykami.</desc>
+    <category lang="pl">program publicystyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796101.jpg" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20270101060000 +0100" stop="20270101120000 +0100" channel="TV echo 24">
     <title lang="pl">Wrocławski lokalny program informacyjno-publicystyczny</title>
     <category lang="pl">program informacyjny</category>
@@ -60728,6 +60734,15 @@ Urzędnik pojawia się w domu Poyraza, aby zweryfikować prawdziwość jego zwi�
     <desc lang="pl">Najważniejsze informacje z Lublina, Chełma, Kraśnika, Łukowa oraz Rejowca Fabrycznego.</desc>
     <category lang="pl">program informacyjny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3393375.jpg" />
+    <rating>
+      <value>0</value>
+    </rating>
+  </programme>
+  <programme start="20270102192000 +0100" stop="20270102192500 +0100" channel="NEW TV">
+    <title lang="pl">Prognoza pogody</title>
+    <desc lang="pl">Informacje o pogodzie, jaka czeka nas przez najbliższą dobę.</desc>
+    <category lang="pl">program informacyjny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4796101.jpg" />
     <rating>
       <value>0</value>
     </rating>
@@ -65608,15 +65623,6 @@ Część pola golfowego z krótko przyciętą trawą to fairway. Czasem jest to 
     <category lang="pl">program publicystyczny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3936599.jpg" />
     <country lang="pl">"Polska"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20270101071000 +0100" stop="20270101072000 +0100" channel="TVP World">
-    <title lang="pl">You and AI</title>
-    <category lang="pl">program publicystyczny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419784.jpg" />
-    <episode-num system="onscreen">E42</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -70904,6 +70910,20 @@ Część pola golfowego z krótko przyciętą trawą to fairway. Czasem jest to 
     <episode-num system="onscreen">7</episode-num>
     <rating>
       <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20270102192000 +0000" stop="20270102200000 +0000" channel="Remonty TV">
+    <title lang="pl">Remont na 5+</title>
+    <desc lang="pl">W kolejnym sezonie zostaną zrealizowane aż cztery całkiem różne od siebie inwestycje, z innym zakresem prac, wyzwaniami oraz stosowanymi rozwiązaniami. Ekipa z Krakowa zajmuje się wykończeniem mieszkania w stanie deweloperskim. Kamera odwiedza też Sosnowiec, gdzie jest przeprowadzany remont starego domu. Trzecia lokalizacja to Zabrze, a ostatnia Góry Sowie. Tu odbywa się metamorfoza stodoły we wnętrze, w którym można zamieszkać.</desc>
+    <credits>
+      <presenter>Aleksandra Herbst</presenter>
+      <presenter>Daniel Wieleba</presenter>
+    </credits>
+    <date>2026</date>
+    <category lang="pl">magazyn poradnikowy</category>
+    <episode-num system="onscreen">S13 E15</episode-num>
+    <rating>
+      <value>12</value>
     </rating>
   </programme>
   <programme start="20270101071000 +0000" stop="20270101081000 +0000" channel="Newsmax Polska">
