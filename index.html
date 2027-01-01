@@ -109,7 +109,7 @@ const controller=new AbortController();const timeout=setTimeout(()=>controller.a
 function setPlayerStatus(text){$('live').textContent=text}
 function play(c){
  activeUrl=c.url;recent=[c.url,...recent.filter(x=>x!==c.url)].slice(0,20);localStorage.setItem('krasnal-recent',JSON.stringify(recent));$('current').textContent=c.name;$('placeholder').style.display='none';setPlayerStatus('ŁĄCZENIE');localStorage.setItem('krasnal-last-channel',c.url);
- const v=$('video');const isHls=window.Hls&&Hls.isSupported()&&/\.m3u8(?:$|[?#])/i.test(c.url);
+ const v=$('video');$('quality').disabled=true;$('quality').innerHTML='<option value="-1">Jakość: auto</option>';const isHls=window.Hls&&Hls.isSupported()&&/\.m3u8(?:$|[?#])/i.test(c.url);
  if(isHls){
   let h=window.hlsPlayer;
   if(!h){
@@ -127,7 +127,7 @@ function play(c){
  render()
 }
 $('quality').onchange=()=>{if(window.hlsPlayer)window.hlsPlayer.currentLevel=Number($('quality').value)};
-$('bufferMode').onchange=()=>{const h=window.hlsPlayer;if(!h)return;const p=$('bufferMode').value;h.config.maxBufferLength=p==='light'?25:p==='large'?90:60;h.config.maxMaxBufferLength=p==='light'?40:p==='large'?120:90;h.config.maxBufferSize=(p==='light'?32:p==='large'?96:72)*1000*1000;$('report').textContent='Profil buforowania zmieniony. Maksymalny bufor zależy od źródła i pamięci urządzenia.'};
+$('bufferMode').onchange=()=>{const c=channels.find(x=>x.url===activeUrl);if(c&&window.hlsPlayer){window.hlsPlayer.destroy();window.hlsPlayer=null;play(c)}$('report').textContent='Zmieniono profil buforowania. Maksymalny bufor zależy od źródła i pamięci urządzenia.'};
 $('fullscreen').onclick=()=>{const p=document.querySelector('.player');if(document.fullscreenElement)document.exitFullscreen?.();else p.requestFullscreen?.()};
 $('pip').onclick=async()=>{const v=$('video');try{if(document.pictureInPictureElement)await document.exitPictureInPicture();else if(document.pictureInPictureEnabled&&v.readyState>=2)await v.requestPictureInPicture();else $('report').textContent='Mini odtwarzacz nie jest dostępny w tej przeglądarce.'}catch(e){$('report').textContent='Mini odtwarzacz jest niedostępny dla tego źródła.'}};
 $('verifyVisible').onclick=async()=>{const q=normSearch($('search').value);const all=channels.filter(c=>!c.external&&!c.catalogOnly);const matches=q?all.filter(c=>normSearch(c.name+' '+c.group+' '+c.tvgName).includes(q)):all.filter(c=>activeGroup==='Wszystkie'||c.group===activeGroup);const todo=matches.filter(c=>!verifiedNow.has(c.url)).slice(0,12);if(!todo.length){$('report').textContent='Brak nowych transmisji do sprawdzenia.';return}$('verifyVisible').disabled=true;$('report').textContent='Testuję '+todo.length+' transmisji…';await Promise.all(todo.map(verifyStream));$('report').textContent='Test zakończony: '+todo.filter(c=>verifiedNow.get(c.url)==='online').length+' działających z '+todo.length+' sprawdzonych.';$('verifyVisible').disabled=false;render()};
