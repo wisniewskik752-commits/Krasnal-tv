@@ -70,13 +70,38 @@ button.primary{background:linear-gradient(120deg,#8b7cff,#55d9c2);border:0;color
 .channel .state{z-index:1}.channel .fav{z-index:2}
 @media(max-width:520px){.tools>*{flex:1 1 calc(50% - 8px)}.tools select{min-width:0}.now strong{font-size:16px}.player{border-radius:13px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* KRASNAL TV player and menu refresh */
+header{gap:12px;min-width:0}header>div{min-width:0}header>div:last-child{flex-wrap:wrap;justify-content:flex-end}
+.sub,.brand,.now strong,.cname,.cgroup,.tag,.state{overflow-wrap:anywhere;word-break:normal}.sub{line-height:1.45}
+.player{isolation:isolate;min-height:180px}.player video{display:block;width:100%;height:100%;min-height:180px;object-fit:contain}
+.placeholder{z-index:1;max-width:90%;overflow-wrap:anywhere}
+.player-controls{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:38px 12px 10px;background:linear-gradient(transparent,#03060cf2 42%);display:grid;gap:8px}
+.player-controls .seek{width:100%;height:5px;padding:0;border:0;accent-color:var(--glow)}
+.player-controls .control-row{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
+.player-controls .control-group{display:flex;align-items:center;gap:6px;min-width:0}
+.player-controls button{min-width:40px;min-height:38px;padding:7px 10px;border-radius:12px;background:#17233bdc;border-color:#637096;color:#f5f7ff;font-size:13px;font-weight:700}
+.player-controls button.main-play{background:linear-gradient(120deg,#8b7cff,#55d9c2);color:#07121c;border:0;min-width:48px}
+.player-controls .volume{width:74px;padding:0;accent-color:var(--glow)}
+.player-controls .time{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:11px}
+.player-controls select{max-width:116px;min-width:0;padding:7px;font-size:11px}
+.menu-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;margin:12px 0 8px;padding:11px 13px;border-radius:13px;background:#111b30;border:1px solid #354263;color:#e7eaff;font-weight:750}
+#filters{display:flex;gap:7px;flex-wrap:wrap;padding:4px 0 8px}#filters button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.channel{min-width:0;overflow:hidden}.channel>span:nth-child(2){overflow-wrap:anywhere}
+.cname{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3;max-height:2.6em}
+.cgroup{white-space:normal;line-height:1.35}.channel .state{white-space:normal;max-width:calc(100% - 14px);line-height:1.2;text-align:center}
+.channel .fav{flex:0 0 30px}#quickTabs{overscroll-behavior-x:contain}#quickTabs button{flex:0 0 auto}
+.tools{align-items:stretch}.tools button{min-height:42px;white-space:normal;overflow-wrap:anywhere}.tools select{min-height:42px}
+@media(max-width:520px){.player-controls{padding:30px 8px 8px;gap:6px}.player-controls .control-row{gap:5px}.player-controls button{min-width:36px;min-height:36px;padding:6px 8px;font-size:12px}.player-controls .volume{width:56px}.player-controls select{max-width:104px}.menu-toggle{margin-top:10px}.filters{max-height:180px;overflow:auto}.channel{min-height:106px}.channel .state{font-size:9px}}
+@media(max-width:360px){.player-controls .volume{display:none}.player-controls select{max-width:92px}.list{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header><div><div class="brand">KRASNAL <span>TV</span> <small style="font-size:10px;color:#a99fff;vertical-align:middle;border:1px solid #544b89;border-radius:7px;padding:3px 6px">FINAL</small></div><div class="sub">Wydanie końcowe • inteligentna weryfikacja • dopracowane odtwarzanie</div></div><div style="display:flex;align-items:center;gap:10px"><button id="install">＋ Zainstaluj aplikację</button><div class="sub" id="status">Łączenie z katalogiem…</div></div></header>
 <main>
 <section class="panel">
- <div class="player"><video id="video" controls playsinline></video><div class="placeholder" id="placeholder">Wybierz kanał z listy po prawej.<br><small>Bufor adaptacyjny do 150 s • automatyczne ponawianie i naprawa błędów.</small></div></div>
+ <div class="player"><video id="video" playsinline preload="metadata"></video><div class="placeholder" id="placeholder">Wybierz kanał z listy.<br><small>Odtwarzacz KRASNAL TV</small></div><div class="player-controls" id="playerControls" aria-label="Sterowanie odtwarzaczem"><input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Pozycja odtwarzania"><div class="control-row"><div class="control-group"><button id="playerPlay" class="main-play" aria-label="Odtwórz lub wstrzymaj">▶</button><button id="back10" aria-label="Cofnij 10 sekund">↶ 10</button><button id="forward10" aria-label="Przewiń 10 sekund">10 ↷</button><span class="time" id="playerTime">0:00 / 0:00</span></div><div class="control-group"><button id="mute" aria-label="Wycisz">🔊</button><input class="volume" id="volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Głośność"><select id="playerQuality" aria-label="Jakość"><option value="-1">Auto</option></select><button id="playerFullscreen" aria-label="Pełny ekran">⛶</button></div></div></div></div>
  <div class="now"><div><div class="sub">TERAZ OGLĄDASZ</div><strong id="current">Nie wybrano kanału</strong></div><span class="tag" id="live">GOTOWY</span></div>
  <div class="tools"><button id="reload" class="primary">Odśwież kanały</button><button id="reconnect">Połącz ponownie</button><button id="scan">Skanuj listę</button><button id="import">Wczytaj własne M3U</button><button id="verifyVisible">Sprawdź transmisje</button><button id="fullscreen">Pełny ekran</button><button id="pip">Mini odtwarzacz</button><select id="bufferMode" aria-label="Profil buforowania"><option value="balanced">Bufor: stabilny</option><option value="light">Bufor: oszczędny</option><option value="large">Bufor: większy</option></select><select id="quality" aria-label="Jakość obrazu"><option value="-1">Jakość: auto</option></select><input id="file" type="file" accept=".m3u,.m3u8,text/plain" hidden></div><div id="report" class="sub" aria-live="polite"></div><div class="epgbox"><div class="epghead"><div><strong>Program TV</strong><div class="sub">Przewodnik XMLTV odświeżany automatycznie co 6 godzin.</div></div><button id="loadEpg">Pobierz EPG</button></div><div id="epgStatus" class="sub" aria-live="polite">EPG pobierze się automatycznie przy uruchomieniu.</div><div id="epgList" class="epglist"></div></div>
  <div class="sub">Wyszukiwanie pokazuje wyłącznie transmisje, które przeszły test odtwarzania w tej sesji. Pozycje katalogowe bez adresu streamu prowadzą tylko do oficjalnych stron. Test przeglądarkowy może być ograniczony przez CORS, DRM lub geoblokadę.</div>
@@ -84,7 +109,7 @@ button.primary{background:linear-gradient(120deg,#8b7cff,#55d9c2);border:0;color
 <aside class="panel">
  <h2>Kanały <span id="count" class="sub"></span></h2>
  <input id="search" class="search" placeholder="Szukaj kanału… pokażę tylko sprawdzone transmisje">
- <div class="p3-tabs" id="quickTabs"><button class="active" data-view="all">Wszystkie</button><button data-view="working">✓ Działające</button><button data-view="fav">★ Ulubione</button><button data-view="recent">Ostatnie</button></div><div class="filters" id="filters"></div><div class="p3-count" id="searchHint">Szukaj po nazwie, skrócie lub kategorii</div>
+ <div class="p3-tabs" id="quickTabs"><button class="active" data-view="all">Wszystkie</button><button data-view="working">✓ Działające</button><button data-view="fav">★ Ulubione</button><button data-view="recent">Ostatnie</button></div><details class="category-menu"><summary class="menu-toggle">☰ Kategorie i filtry <span>⌄</span></summary><div class="filters" id="filters"></div></details><div class="p3-count" id="searchHint">Szukaj po nazwie, skrócie lub kategorii</div>
  <div class="list" id="channels"><div class="empty">Pobieranie listy…</div></div>
 </aside>
 </main>
@@ -116,7 +141,7 @@ function play(c){
    h=new Hls({enableWorker:true,lowLatencyMode:false,maxBufferLength:60,maxMaxBufferLength:90,maxBufferSize:72*1000*1000,backBufferLength:25,startLevel:-1,capLevelToPlayerSize:true,manifestLoadingMaxRetry:8,manifestLoadingRetryDelay:1200,manifestLoadingMaxRetryTimeout:20000,levelLoadingMaxRetry:8,levelLoadingRetryDelay:1200,fragLoadingMaxRetry:10,fragLoadingRetryDelay:1200,fragLoadingMaxRetryTimeout:30000,nudgeMaxRetry:8,highBufferWatchdogPeriod:2});
    window.hlsPlayer=h;
    h.attachMedia(v);
-   h.on(Hls.Events.MANIFEST_PARSED,()=>{const q=$('quality');q.innerHTML='<option value="-1">Jakość: auto</option>';h.levels.forEach((level,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=(level.height?level.height+'p':'Poziom '+(i+1))+(level.bitrate?' • '+Math.round(level.bitrate/1000)+' kb/s':'');q.append(o)});q.disabled=h.levels.length===0;v.play().then(()=>setPlayerStatus('NA ŻYWO')).catch(()=>setPlayerStatus('NACIŚNIJ PLAY'))});
+   h.on(Hls.Events.MANIFEST_PARSED,()=>{const q=$('quality');q.innerHTML='<option value="-1">Jakość: auto</option>';h.levels.forEach((level,i)=>{const o=document.createElement('option');o.value=String(i);o.textContent=(level.height?level.height+'p':'Poziom '+(i+1))+(level.bitrate?' • '+Math.round(level.bitrate/1000)+' kb/s':'');q.append(o)});q.disabled=h.levels.length===0;syncPlayerQuality();v.play().then(()=>setPlayerStatus('NA ŻYWO')).catch(()=>setPlayerStatus('NACIŚNIJ PLAY'))});
    h.on(Hls.Events.ERROR,(_,d)=>{if(!d.fatal){if(d.details===Hls.ErrorDetails.BUFFER_STALLED_ERROR)setPlayerStatus('BUFOROWANIE…');return}if(d.type===Hls.ErrorTypes.NETWORK_ERROR){setPlayerStatus('PONAWIANIE…');h.startLoad()}else if(d.type===Hls.ErrorTypes.MEDIA_ERROR){setPlayerStatus('NAPRAWA ODTWARZANIA…');h.recoverMediaError()}else setPlayerStatus('BŁĄD ŹRÓDŁA')});
   }else{v.pause();h.stopLoad()}
   h.loadSource(c.url);
@@ -126,7 +151,20 @@ function play(c){
  }
  render()
 }
-$('quality').onchange=()=>{if(window.hlsPlayer)window.hlsPlayer.currentLevel=Number($('quality').value)};
+
+const playerVideo=$('video');
+const formatPlayerTime=n=>{if(!Number.isFinite(n))return '0:00';const m=Math.floor(n/60),s=Math.floor(n%60);return m+':'+String(s).padStart(2,'0')};
+function syncPlayerQuality(){const source=$('quality'),target=$('playerQuality');if(!source||!target)return;target.innerHTML='';[...source.options].forEach(o=>{const n=document.createElement('option');n.value=o.value;n.textContent=o.textContent.replace('Jakość: ','');target.append(n)});target.value=source.value;target.disabled=source.disabled}
+function updatePlayerControls(){const d=playerVideo.duration||0,t=playerVideo.currentTime||0;$('seek').value=d?Math.round(t/d*1000):0;$('playerTime').textContent=formatPlayerTime(t)+' / '+formatPlayerTime(d);$('playerPlay').textContent=playerVideo.paused?'▶':'Ⅱ';$('playerPlay').setAttribute('aria-label',playerVideo.paused?'Odtwórz':'Wstrzymaj');$('mute').textContent=playerVideo.muted||playerVideo.volume===0?'🔇':'🔊'}
+['timeupdate','durationchange','play','pause','volumechange','loadedmetadata','ended','waiting','playing'].forEach(ev=>playerVideo.addEventListener(ev,updatePlayerControls));
+$('playerPlay').onclick=()=>{if(playerVideo.paused)playerVideo.play().catch(()=>setPlayerStatus('NACIŚNIJ PLAY'));else playerVideo.pause()};
+$('back10').onclick=()=>{playerVideo.currentTime=Math.max(0,(playerVideo.currentTime||0)-10)};
+$('forward10').onclick=()=>{if(Number.isFinite(playerVideo.duration))playerVideo.currentTime=Math.min(playerVideo.duration,playerVideo.currentTime+10);else playerVideo.currentTime+=10};
+$('seek').oninput=()=>{if(Number.isFinite(playerVideo.duration)&&playerVideo.duration>0)playerVideo.currentTime=playerVideo.duration*Number($('seek').value)/1000};
+$('mute').onclick=()=>{playerVideo.muted=!playerVideo.muted;updatePlayerControls()};
+$('volume').oninput=()=>{playerVideo.volume=Number($('volume').value);playerVideo.muted=playerVideo.volume===0;updatePlayerControls()};
+$('playerFullscreen').onclick=()=>$('fullscreen').click();
+$('quality').onchange=()=>{if(window.hlsPlayer)window.hlsPlayer.currentLevel=Number($('quality').value);$('playerQuality').value=$('quality').value};$('playerQuality').onchange=()=>{$('quality').value=$('playerQuality').value;$('quality').dispatchEvent(new Event('change'))};
 $('bufferMode').onchange=()=>{const c=channels.find(x=>x.url===activeUrl);if(c&&window.hlsPlayer){window.hlsPlayer.destroy();window.hlsPlayer=null;play(c)}$('report').textContent='Zmieniono profil buforowania. Maksymalny bufor zależy od źródła i pamięci urządzenia.'};
 $('fullscreen').onclick=()=>{const p=document.querySelector('.player');if(document.fullscreenElement)document.exitFullscreen?.();else p.requestFullscreen?.()};
 $('pip').onclick=async()=>{const v=$('video');try{if(document.pictureInPictureElement)await document.exitPictureInPicture();else if(document.pictureInPictureEnabled&&v.readyState>=2)await v.requestPictureInPicture();else $('report').textContent='Mini odtwarzacz nie jest dostępny w tej przeglądarce.'}catch(e){$('report').textContent='Mini odtwarzacz jest niedostępny dla tego źródła.'}};
