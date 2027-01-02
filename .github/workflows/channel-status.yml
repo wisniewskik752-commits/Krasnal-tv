@@ -1,6 +1,12 @@
 name: KRASNAL TV channel status
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - "krasnal-tv.m3u"
+      - "scripts/check_channels.py"
+      - "tests/**"
+      - ".github/workflows/channel-status.yml"
   schedule:
     - cron: "23 */6 * * *"
 permissions:
@@ -24,6 +30,7 @@ jobs:
       - name: Build HLS-aware status report
         run: python3 scripts/check_channels.py
       - name: Commit report
+        if: github.event_name != 'pull_request'
         run: |
           if git diff --quiet -- catalog-status.json; then
             echo "Report unchanged"
